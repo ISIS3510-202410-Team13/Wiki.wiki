@@ -1,4 +1,4 @@
-**Team 13**
+# Team 13
 
 * Juan Felipe Castaño - jf.castanol@uniandes.edu.co
 * Santiago Mora - s.moraf@uniandes.edu.co
