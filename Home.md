@@ -187,3 +187,55 @@ Hola mi nombre es David quisiera hacerte unas cuantas preguntas sobre un posible
 ## Video Solution Prototype
 
 [Link to video](https://www.youtube.com/watch?v=umP5CQNruHA)
+
+## Brainstorming process
+
+"The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
+
+The performed brainstorm process consisted of the 2nd main stage of design thinking, in this case to ideate or generate novel solutions by pushing our creativity to the limits generating lots of ideas that could potentially have an important role in the prototype and testing stage. In this case, our group (13) decided to choose these 4 problems:
+
+•	University Gastronomic Offer
+•	Clothes in Bogotá (Reuse)
+•	University Marketplace
+•	Los Andes Parking App
+
+And after careful consideration, we decided to select University Gastronomic Offer and University Marketplace, as this two offered us the greatest number of opportunities to generate solutions. 
+
+Firstly, we went through a process of divergence, where each one of us decided to generate a lot of ideas for both selected problems. We didn’t care if the ideas where to crazy or disruptive, we knew that we would then have a process of convergence where we would analyze all the ideas, we generated to find a potential solution. 
+
+  
+
+For example, we had ideas like, exact navigation to restaurants, real time capacity indicator of restaurants, discussion forums, this and many more where the ideas we thought for the U. Gastronomic Offer. After this process it was necessary to find a potential solution gathering the most important ideas and finding a point of convergence, and for this we initiated a process of separation by categories, where we would separate each idea into one of these 4 categories:
+
+•	The rational choice
+•	The most likely to delight.
+•	The darling 
+•	The long shot. 
+
+ 
+
+We categorized U. Gastronomic Offer as follows:
+
+ 
+
+For the rational, or more feasible and achievable ideas we selected menus of the restaurant and an exact route to a specific restaurant, as we showed in our prototype late on. For the delightful, or a feature that will be people’s favorite we chose a preference quiz, where they would answer a series of questions if they were undecisive of where to eat. We also added the ability to see the exact capacity of a restaurant in real time. For the darling, or our team’s favorite we chose the ability to book/reserve a table at a restaurant. Also, to have the possibility to have a 3D render of the surrounding areas of the campus to get an exact view of where are some restaurants located, and a route to those hidden gems. Finally, for the long shot we selected the option for users to get a daily summary video of the most ordered restaurants the day before, so people will get recommendations. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+The process was the exact same for the U. Marketplace, here is how we categorized it:
+
+ 
+
+For the rational we decided that it was essential that people could rate both products and vendors of the marketplace, so people would get a more curated experience knowing what the reputation of the seller/exchanger was. Also, we obviously included the possibility to trade, being this the core and main purpose of the application to solve the ongoing problematic. For the delightful we chose to be able to have a auction system where people would be able to auction different items that other students may need but is kind of limited and or hard to get. We also considered that it was crucial to have a financial history, or a history of the sell or trade of goods they have made over a span of time, so students can have a track of the money they have saved or made using the app. For the darling we chose a feature that is more into the publicity side, where students could get their products higher ranked, or shown first by paying a certain fee. And finally, the long shot we came up with the idea of having partnerships with retailers and offer different other services through the app. 
+
+After all this process, we gathered and converged all the ideas that we categorized into the rational and most likely to delight for the idea of U. Gastronomic. We chose this one because it offered the greatest number of possibilities to find a solution by our ideation process. We then decided to create a prototype where we empathized by getting on the user’s shoes, understood the problematic and offered different ideas to create a feasible solution by giving student’s the possibility to have access to an app where they could find different restaurants near the campus depending on different ratings and have a variety to choose from and then grade the restaurant so other students now if it is worth visiting. 
