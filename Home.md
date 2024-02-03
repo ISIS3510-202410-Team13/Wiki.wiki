@@ -96,3 +96,25 @@
 > Para qué: Identificar las áreas de desconfianza ayuda a tomar precauciones y a seleccionar plataformas confiables para realizar transacciones seguras.
 
 ### Problem 4: Los Andes Parking App
+#### Entrevista
+* * ¿Qué medio de transporte sueles utilizar para movilizarte a la universidad?
+> Por qué: Saber qué medio de transporte se usa es útil dado que conseguir parqueaderos en moto y en auto son problemas muy diferentes
+> Para qué: Dependiendo de la respuesta, esto permite enfocar mejor las siguientes preguntas
+
+* * ¿Cuando usas tu vehículo, sueles tener problemas para encontrar dónde parquear?
+> Por qué: Saber si este es un problema para el entrevistado nos ayuda a saber qué tan necesaria es nuestra aplicación
+> Para qué: Conocer la necesidad del entrevistado nos ayuda a saber qué tan pertinente sería hacer una aplicación enfocada a este problema
+
+* * ¿Cuando estás parqueando al llegar a algún lugar, cómo encuentras dónde parquear?
+> Por qué: Esto nos permite saber cuáles son los otros métodos para encontrar parqueaderos
+> Para qué: Saber qué otros métodos existen nos ayuda a saber qué tan posible sea que personas usen nuestra aplicación
+
+* * ¿Alguna vez haz usado una aplicación que te diga dónde puedes parquear?
+> Por qué: Esto nos ayuda a conocer si esta persona resuelve el problema con una solución como la nuestra
+> Para qué: Para saber si soluciones como la nuestra suelen ser útiles para las personas
+
+* * ¿Por qué no? (Alternativamente: ¿Y qué opinas de la aplicación?)
+> Por qué: Esto nos permite conocer la razón por la que soluciones así no se usan o razones por las que una solución se considera buena
+> Para qué: Para saber qué han hecho bien o mal otras soluciones
+
+
