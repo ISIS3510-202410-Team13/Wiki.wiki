@@ -39,8 +39,65 @@
 
 
 ### Problem 2: Clothes in Bogota (Reuse)
+#### Interview 
+> Hola, me llamo Juan Felipe Castaño. Gracias por aceptar participar en esta entrevista.
+El objetivo de esta entrevista es conocer los comportamientos y motivaciones de las personas en relación con la donación y reutilización de ropa, específicamente en Bogotá.
+¿Te importa si grabo esta entrevista como referencia?
+
+Antes de empezar me gustaría saber más de ti. Tu nombre, edad, carrera que estudias y semestre.
+	
+> **Situación 1: Donación de ropa**
+> 
+> > ¿Puede describir una experiencia reciente en la que haya donado ropa o participado en un acto de donación de ropa?
+> 
+> Propósito: Comprender las experiencias personales y las motivaciones del entrevistado en relación con la donación de ropa.
+
+**Situación 2: Compra de ropa de segunda mano**
+> 
+> > ¿Qué opina sobre comprar ropa de segunda mano o visitar tiendas de segunda mano?
+> 
+> Propósito: Explorar las opiniones y experiencias del entrevistado en relación con la compra de ropa de segunda mano.
+
+**Situación 3: Participación en un intercambio de ropa**
+> 
+> > ¿Ha participado alguna vez en un intercambio de ropa? En caso afirmativo, ¿podría compartir su experiencia?
+> 
+> Propósito: Investigar las experiencias y percepciones del entrevistado sobre los eventos de intercambio de ropa.
+
+**Situación 4: Clasificación de donaciones en una organización benéfica**
+> 
+> > ¿Alguna vez ha sido voluntario o ha participado en la clasificación de donaciones en una organización benéfica? En caso afirmativo, ¿podría hablarme de ello?
+> 
+> Finalidad: Conocer las experiencias y perspectivas del entrevistado sobre la gestión de la ropa donada.
+
+**Preguntas abiertas:**
+> 
+> > ¿Qué opina del impacto medioambiental de la industria de la moda?
+> 
+> Finalidad: Medir la concienciación y las actitudes del entrevistado respecto al impacto medioambiental de la industria de la moda.
+
+> > ¿Qué le motiva a apoyar las prácticas de moda sostenible?
+> 
+> Objetivo: Comprender las motivaciones y valores personales del entrevistado en relación con la moda sostenible.
+
+Gracias por compartir hoy sus ideas y experiencias con nosotros. Su aportación será valiosa para comprender las perspectivas de la gente sobre la donación y reutilización de ropa.
+¿Tiene alguna idea o comentario final que le gustaría compartir antes de concluir la entrevista?
+Una vez más, gracias por su tiempo y su participación.
+
+#### Interview summary
+
+#### Interview Situations
+
+|Situation|What?|How?|Why?|Who?|
+|---|---|---|---|---|
+|1|a|a|a|a|
+
 ### Problem 3: University Marketplace
 #### Interview
+Hola mi nombre es David quisiera hacerte unas cuantas preguntas sobre un posible problema que hemos identificado, ¿estás de acuerdo con responder unas cortas preguntas?
+
+Últimamente hemos identificado que los estudiantes de la universidad están interesados en comprar y vender material como libros y materiales para las diferentes materias y así tener un ingreso extra y/o conseguir un ahorro durante el cursar de sus actividades académicas, en ese orden de ideas:
+
 * * ¿Qué carrera estudias?
 
 > Por qué: La elección de la carrera puede influir en la necesidad de adquirir materiales específicos, lo cual puede variar según el área de estudio.
@@ -97,7 +154,7 @@
 #### Interview Summary
 [Interview link](https://drive.google.com/file/d/1osIucNpwAJ193RXihlM8hpJhYMWo41Tt/view?usp=sharing)
 
-#### Interview sotuations
+#### Interview situations
 
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
