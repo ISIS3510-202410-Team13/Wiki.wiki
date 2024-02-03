@@ -27,7 +27,7 @@
 * * ¿Qué debería tener una solución tecnológica para mejorar tu forma de comer dentro de la u?
 > Queremos saber qué caracterisitcas considera importantes el entrevistado para una solución tecnológica destinada a mejorar la oferta gastronomica dentro de la universidad.
 #### Interview Summary
-
+[Interview Link](https://drive.google.com/file/d/1lmmQbfszbSMbCMWaXIYBT3nk56_RWiQX/view?usp=drive_link)
 ### Problem 2: Clothes in Bogota (Reuse)
 ### Problem 3: University Marketplace
 ### Problem 4: Los Andes Parking App
