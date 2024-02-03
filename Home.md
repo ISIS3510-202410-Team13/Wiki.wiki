@@ -40,8 +40,23 @@
 
 ### Problem 2: Clothes in Bogota (Reuse)
 #### Interview 
+* * ¿Puedes describir una experiencia reciente en la que hayas donado ropa o participado en un acto de donación de ropa?
+> Propósito: Comprender las experiencias personales y las motivaciones del entrevistado en relación con la donación de ropa.
 
+* * ¿Qué opinas sobre comprar ropa de segunda mano o visitar tiendas de segunda mano?
+> Propósito: Explorar las opiniones y experiencias del entrevistado en relación con la compra de ropa de segunda mano.
 
+* * ¿Has participado alguna vez en un intercambio de ropa? Si es así, ¿podrías compartir tu experiencia?
+> Propósito: Investigar las experiencias y percepciones del entrevistado sobre los eventos de intercambio de ropa.
+
+* * ¿Alguna vez has sido voluntaria o has participado en la clasificación de donaciones en una organización benéfica? Si es así, ¿podrías hablarme de ello?
+> Propósito: Conocer las experiencias y perspectivas del entrevistado sobre la gestión de la ropa donada.
+
+* * ¿Qué opinas del impacto medioambiental de la industria de la moda?
+> Propósito: Medir la concienciación y las actitudes del entrevistado respecto al impacto medioambiental de la industria de la moda.
+
+* * ¿Qué te motiva a apoyar las prácticas de moda sostenible?
+> Propósito: Comprender las motivaciones y valores personales del entrevistado en relación con la moda sostenible.
 
 
 #### Interview summary
