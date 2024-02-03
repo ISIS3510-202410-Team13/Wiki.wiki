@@ -128,4 +128,9 @@
 > Por qué: Esto nos permite conocer la razón por la que soluciones así no se usan o razones por las que una solución se considera buena
 > Para qué: Para saber qué han hecho bien o mal otras soluciones
 
+* * ¿Qué sentirías que debería tener una aplicación de parqueo para que la utilices?
+> Por qué: Esta información es relevante para saber en qué aspectos nos debemos enfocar
+> Para qué: Para conocer los aspectos de la aplicación más relevantes para el usuario final
 
+#### Interview Summary
+[Interview link](https://drive.google.com/file/d/1D3kc8hUZ1F1_xyumn2g78gU94NO34LsK/view?usp=sharing)
