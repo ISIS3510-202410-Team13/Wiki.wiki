@@ -33,9 +33,9 @@
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
 |1|The user is walking down the street searching for a place where to eat |He seems to be listening to the recommendation of his friends but it doesn't always seem to be useful|Because it doesn't exists a place where to find all he places near the university |University Student he seems pretty hungry but he is a newbie and doesn't know anyone|
-|2|a|a|a|a|
-|3|a|a|a|a|
-|4|a|a|a|a|
+|2|The user is hosting friends from out of town near the university and wants to take them out for dinner.|He asks local students for recommendations and checks online reviews of nearby restaurants.|Because he wants to impress his friends with a good dining experience and showcase the local food scene.|University student acting as a host to visiting friends|
+|3|The user is attending a late-night study session before an exam session at the university and needs a quick snack|He browses through nearby stores and vending machines|Because he needs something convenient ato keep him going during the study night|Student studying late at night. He seems pretty worried over not finding where to eat|
+|4|The user is looking for healthy food options near the university|He checks several food delivery apps and websites but most options seem limited and not very nutritious or diverse|Because the user wants to maintain a healthy diet even when eating out, but the available options don't meet his favorite options |University student who whats to eat healthy and cheap near the university with his friends.|
 
 
 ### Problem 2: Clothes in Bogota (Reuse)
