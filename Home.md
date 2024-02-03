@@ -134,3 +134,9 @@
 
 #### Interview Summary
 [Interview link](https://drive.google.com/file/d/1D3kc8hUZ1F1_xyumn2g78gU94NO34LsK/view?usp=sharing)
+
+
+
+## Video Solution Prototype
+
+[Link to video](https://www.youtube.com/watch?v=umP5CQNruHA)
