@@ -32,7 +32,7 @@
 #### Interview Situations
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
-|1|a|a|a|a|
+|1|The user is walking down the street searching for a place where to eat |He seems to be listening to the recommendation of his friends but it doesn't always seem to be useful|Because it doesn't exists a place where to find all he places near the university |University Student he seems pretty hungry but he is a newbie and doesn't know anyone|
 |2|a|a|a|a|
 |3|a|a|a|a|
 |4|a|a|a|a|
