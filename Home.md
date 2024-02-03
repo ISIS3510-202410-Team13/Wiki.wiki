@@ -190,7 +190,6 @@ Hola mi nombre es David quisiera hacerte unas cuantas preguntas sobre un posible
 
 ## Brainstorming process
 
-"The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
 The performed brainstorm process consisted of the 2nd main stage of design thinking, in this case to ideate or generate novel solutions by pushing our creativity to the limits generating lots of ideas that could potentially have an important role in the prototype and testing stage. In this case, our group (13) decided to choose these 4 problems:
 
