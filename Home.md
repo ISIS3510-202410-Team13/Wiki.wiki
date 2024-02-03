@@ -68,7 +68,10 @@
 
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
-|1|a|a|a|a|
+|1|The user starts to organize his closet and realizes that he has a lot of unused clothes |He doesn't seem to know what do to do with all this unused clothes | He is not familiar with sustainable practices and doesn't know where to study or find information about this| University Student worried about the excess of unused clothes and what to do about it |
+|2|The user considers purchasing clothes from second-hand sources such as thrift stores or online platforms|He researches various thrift stores in his area and explores online platforms specializing in second-hand clothing sales|He wants to reduce his environmental footprint by supporting sustainable fashion practices and finds second-hand shopping more affordable|Environmentally conscious individuals, budget-conscious shoppers, and those seeking unique fashion finds|
+|3|The user receives an invitation to participate in a clothing exchange event hosted by a local community group|He decides to attend the event, bringing along gently used clothes he no longer wears in exchange for other participants items|He sees clothing exchange as an opportunity to refresh his wardrobe without spending a lot of money |People of all ages interested in sustainable fashion initiatives and low prices for clothing|
+|4|The user volunteers to help sort through donated clothes at a charitable organization|He collaborates with other volunteers to efficiently process donations|Optimize the use of donated items, and assisting those in need|Individuals, and organizational supporters committed to social welfare|
 
 ### Problem 3: University Marketplace
 #### Interview
@@ -175,9 +178,7 @@ Hola mi nombre es David quisiera hacerte unas cuantas preguntas sobre un posible
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
 |1|The user is driving around, looking for a place to park | He keeps driving and looking around, but there are no suitable places | Because all roadside parking spots are occupied and there aren't any public good ones around | A university student who needs a parking spot but can't seem to find any |
-|2|The user is looking for a class book that will only be use for a few weeks|He asks friends to lend him the book|Because he does not want to spend the little money he has |University student looking for a cheap suitable option for a class book|
-|3|The user is trying to make a deal via WhatsApp to trade some old books he does not need anymore|He browses through nearby stores and group chats looking for the new materials|Because he needs those for the new semester and has a low budget |Student with low budget looking for a cheap alternative to get class material by trading them|
-|4|The user is out of budget so he decides to sell some old books and materials that can be useful for students|He checks several groups or marketplaces but it is not easy to filter and find people interested|Because the user needs money to maintain itself |University student who is out of budget and wants to have a little extra susteinable income.|
+
 
 ## Jouney Maps
 
