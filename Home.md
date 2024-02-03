@@ -181,7 +181,9 @@ Hola mi nombre es David quisiera hacerte unas cuantas preguntas sobre un posible
 
 ## Jouney Maps
 
-[Journey Map.pdf](https://github.com/ISIS3510-202410-Team13/Wiki/files/14150052/Journey.Map.pdf)
+![Whiteboard](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/56626412-0181-4476-a77a-8cd09d2ab68d)
+
+![2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/07c0beca-915f-4de1-a375-f49c8a61d4a6)
 
 
 ## Video Solution Prototype
