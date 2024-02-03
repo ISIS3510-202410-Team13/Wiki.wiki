@@ -199,6 +199,9 @@ The performed brainstorm process consisted of the 2nd main stage of design think
 •	University Marketplace
 •	Los Andes Parking App
 
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/38f03b2f-3314-48e3-b167-87d81bcbcc62)
+
+
 And after careful consideration, we decided to select University Gastronomic Offer and University Marketplace, as this two offered us the greatest number of opportunities to generate solutions. 
 
 Firstly, we went through a process of divergence, where each one of us decided to generate a lot of ideas for both selected problems. We didn’t care if the ideas where to crazy or disruptive, we knew that we would then have a process of convergence where we would analyze all the ideas, we generated to find a potential solution. 
@@ -217,6 +220,8 @@ For example, we had ideas like, exact navigation to restaurants, real time capac
 We categorized U. Gastronomic Offer as follows:
 
  
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/7c09fe60-8937-4541-944b-0a359e4afd8a)
+
 
 For the rational, or more feasible and achievable ideas we selected menus of the restaurant and an exact route to a specific restaurant, as we showed in our prototype late on. For the delightful, or a feature that will be people’s favorite we chose a preference quiz, where they would answer a series of questions if they were undecisive of where to eat. We also added the ability to see the exact capacity of a restaurant in real time. For the darling, or our team’s favorite we chose the ability to book/reserve a table at a restaurant. Also, to have the possibility to have a 3D render of the surrounding areas of the campus to get an exact view of where are some restaurants located, and a route to those hidden gems. Finally, for the long shot we selected the option for users to get a daily summary video of the most ordered restaurants the day before, so people will get recommendations. 
 
@@ -235,6 +240,8 @@ For the rational, or more feasible and achievable ideas we selected menus of the
 The process was the exact same for the U. Marketplace, here is how we categorized it:
 
  
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/11df9c67-a0c8-42a1-930a-db20ebda0bdd)
+
 
 For the rational we decided that it was essential that people could rate both products and vendors of the marketplace, so people would get a more curated experience knowing what the reputation of the seller/exchanger was. Also, we obviously included the possibility to trade, being this the core and main purpose of the application to solve the ongoing problematic. For the delightful we chose to be able to have a auction system where people would be able to auction different items that other students may need but is kind of limited and or hard to get. We also considered that it was crucial to have a financial history, or a history of the sell or trade of goods they have made over a span of time, so students can have a track of the money they have saved or made using the app. For the darling we chose a feature that is more into the publicity side, where students could get their products higher ranked, or shown first by paying a certain fee. And finally, the long shot we came up with the idea of having partnerships with retailers and offer different other services through the app. 
 
