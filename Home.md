@@ -28,6 +28,13 @@
 > Queremos saber qué caracterisitcas considera importantes el entrevistado para una solución tecnológica destinada a mejorar la oferta gastronomica dentro de la universidad.
 #### Interview Summary
 [Interview Link](https://drive.google.com/file/d/1lmmQbfszbSMbCMWaXIYBT3nk56_RWiQX/view?usp=drive_link)
+
+#### Interview Situations
+|Situation|What?|How?|Why?|Who?|
+|---|---|---|---|---|
+|aaa|a|a|a|a|
+
+
 ### Problem 2: Clothes in Bogota (Reuse)
 ### Problem 3: University Marketplace
 #### Interview
