@@ -26,6 +26,8 @@
 > Conocer si el entrevistado utiliza otras formas además de la recomendación directa para sugerir lugares a estudiantes de la universidad.
 * * ¿Qué debería tener una solución tecnológica para mejorar tu forma de comer dentro de la u?
 > Queremos saber qué caracterisitcas considera importantes el entrevistado para una solución tecnológica destinada a mejorar la oferta gastronomica dentro de la universidad.
+#### Interview Summary
+
 ### Problem 2: Clothes in Bogota (Reuse)
 ### Problem 3: University Marketplace
 ### Problem 4: Los Andes Parking App
