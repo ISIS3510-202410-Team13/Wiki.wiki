@@ -135,6 +135,14 @@
 #### Interview Summary
 [Interview link](https://drive.google.com/file/d/1D3kc8hUZ1F1_xyumn2g78gU94NO34LsK/view?usp=sharing)
 
+#### Interview Situations
+
+|Situation|What?|How?|Why?|Who?|
+|---|---|---|---|---|
+|1|The user is driving around, looking for a place to park | He keeps driving and looking around, but there are no suitable places | Because all roadside parking spots are occupied and there aren't any public good ones around | A university student who needs a parking spot but can't seem to find any |
+|2|The user is looking for a class book that will only be use for a few weeks|He asks friends to lend him the book|Because he does not want to spend the little money he has |University student looking for a cheap suitable option for a class book|
+|3|The user is trying to make a deal via WhatsApp to trade some old books he does not need anymore|He browses through nearby stores and group chats looking for the new materials|Because he needs those for the new semester and has a low budget |Student with low budget looking for a cheap alternative to get class material by trading them|
+|4|The user is out of budget so he decides to sell some old books and materials that can be useful for students|He checks several groups or marketplaces but it is not easy to filter and find people interested|Because the user needs money to maintain itself |University student who is out of budget and wants to have a little extra susteinable income.|
 
 
 ## Video Solution Prototype
