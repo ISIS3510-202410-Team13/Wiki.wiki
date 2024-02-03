@@ -144,6 +144,10 @@
 |3|The user is trying to make a deal via WhatsApp to trade some old books he does not need anymore|He browses through nearby stores and group chats looking for the new materials|Because he needs those for the new semester and has a low budget |Student with low budget looking for a cheap alternative to get class material by trading them|
 |4|The user is out of budget so he decides to sell some old books and materials that can be useful for students|He checks several groups or marketplaces but it is not easy to filter and find people interested|Because the user needs money to maintain itself |University student who is out of budget and wants to have a little extra susteinable income.|
 
+## Jouney Maps
+
+[Journey Map.pdf](https://github.com/ISIS3510-202410-Team13/Wiki/files/14150052/Journey.Map.pdf)
+
 
 ## Video Solution Prototype
 
