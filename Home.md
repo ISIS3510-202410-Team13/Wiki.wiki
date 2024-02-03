@@ -32,7 +32,10 @@
 #### Interview Situations
 |Situation|What?|How?|Why?|Who?|
 |---|---|---|---|---|
-|aaa|a|a|a|a|
+|1|a|a|a|a|
+|2|a|a|a|a|
+|3|a|a|a|a|
+|4|a|a|a|a|
 
 
 ### Problem 2: Clothes in Bogota (Reuse)
