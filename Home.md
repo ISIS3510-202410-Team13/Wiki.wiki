@@ -30,4 +30,59 @@
 [Interview Link](https://drive.google.com/file/d/1lmmQbfszbSMbCMWaXIYBT3nk56_RWiQX/view?usp=drive_link)
 ### Problem 2: Clothes in Bogota (Reuse)
 ### Problem 3: University Marketplace
+#### Interview
+* * ¿Qué carrera estudias?
+
+> Por qué: La elección de la carrera puede influir en la necesidad de adquirir materiales específicos, lo cual puede variar según el área de estudio.
+
+> Para qué: Conocer la carrera proporciona contexto sobre las posibles necesidades de materiales, así como la frecuencia con la que podrían requerirse.
+
+* * ¿En tu carrera requieres comprar materiales con frecuencia?
+
+> Por qué: Entender la frecuencia de adquisición de materiales permite evaluar el impacto financiero y logístico que esto podría tener en la vida académica.
+
+> Para qué: Determinar si la compra constante de materiales es una característica común en la carrera ayuda a planificar el presupuesto y la organización del tiempo.
+
+* * ¿Cuándo compras materiales, cuáles son tus primeras opciones?
+
+> Por qué: Conocer las preferencias al adquirir materiales brinda información sobre las prioridades y criterios utilizados en la elección de estos.
+
+> Para qué: Comprender las opciones preferidas al comprar materiales puede ayudar a optimizar el proceso de adquisición y garantizar la mejor calidad posible.
+
+* * ¿Sientes que comprar material en la universidad es costoso?
+
+> Por qué: La percepción de costos puede variar entre estudiantes y es relevante para evaluar la accesibilidad de los materiales requeridos.
+
+> Para qué: Evaluar si la adquisición de materiales es costosa proporciona información sobre posibles barreras económicas para los estudiantes.
+
+* * ¿Tienes material que crees puede ser reutilizado? ¿Y/o ves viable comprar algún tipo de material que haya sido usado?
+
+> Por qué: La consideración de la reutilización de materiales puede estar vinculada a la sostenibilidad y la reducción de residuos.
+
+> Para qué: Evaluar la viabilidad de la reutilización de materiales puede impactar la toma de decisiones en términos económicos y ambientales.
+
+* * ¿Estarías dispuesto(a) a realizar intercambios por algún material?
+
+> Por qué: La disposición para intercambiar materiales puede reflejar una actitud colaborativa y la voluntad de compartir recursos entre estudiantes.
+
+> Para qué: Conocer la disposición para realizar intercambios puede fomentar la creación de redes y la colaboración entre compañeros de estudio.
+
+* * ¿Te sientes cómodo(a) comprando en línea?
+
+> Por qué: La comodidad al realizar compras en línea puede influir en la elección de canales de adquisición de materiales.
+
+> Para qué: Evaluar la comodidad en las compras en línea permite adaptar las estrategias de adquisición a las preferencias individuales.
+
+* * ¿Eres un comprador frecuente en algún Marketplace?
+
+> Por qué: Identificar los marketplaces frecuentados proporciona información sobre las plataformas preferidas y puede revelar patrones de compra.
+
+> Para qué: Conocer los marketplaces preferidos puede simplificar el proceso de búsqueda y adquisición de materiales.
+
+* * ¿En qué desconfías más a la hora de vender o comprar por internet o aplicación móvil?
+
+> Por qué: La desconfianza puede derivar de experiencias previas o preocupaciones relacionadas con la seguridad y la autenticidad de las transacciones.
+
+> Para qué: Identificar las áreas de desconfianza ayuda a tomar precauciones y a seleccionar plataformas confiables para realizar transacciones seguras.
+
 ### Problem 4: Los Andes Parking App
