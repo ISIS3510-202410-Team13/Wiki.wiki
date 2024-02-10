@@ -49,6 +49,9 @@ ttps://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768
 
 
 ## 4. Personas
+
+![persona5](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/2bcf439f-4701-4ac6-9b9c-9eb7c10c9140)
+
 ![persona2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/3010f8c6-0d36-455c-b24e-fe2a23ff52ed)
 
 
