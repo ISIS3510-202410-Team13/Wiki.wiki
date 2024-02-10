@@ -46,7 +46,10 @@ In our daily life as students, we have witnessed how finding various places to e
 ![em3](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768-b127-aedac23e0d96)
 
 
-## 4.
+## 4. Personas
+![persona2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/3010f8c6-0d36-455c-b24e-fe2a23ff52ed)
+
+
 
 
 ## 5.
