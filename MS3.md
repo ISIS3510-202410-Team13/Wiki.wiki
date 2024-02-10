@@ -40,7 +40,10 @@ We choose to focus on Students as the primary user group for the solution. They 
 
 In our daily life as students, we have witnessed how finding various places to eat at a good price or to get out of a tight spot can become somewhat repetitive and can be very good for our health. That is why we decided to proceed with the idea of the University Gastronomic Offer. This idea arises after discussing what solution we could offer through an application since we have experienced the previous problems and feel that it can be of great help to the rest of the university community in solving them. The first thing we did was to summarize the interviews that each of us conducted. Then describe the specific situations of different types of users in the application, and finally, the Journey Maps in which we were able to reflect the motivations of the users, their needs, and critical points for which we can provide a solution. As an extra step, we wanted to give general ideas of what features we wanted the application to have, for example, a map, the restaurants, the menus of each restaurant. Then, going into more detail, we explored other features such as Offers and promotions, the daily menu, discounts for referrals, etc. This was the process that led us to want to consolidate our solution throughout the development sprints.
 
-## 3.
+## 3. Empathy Maps for different prospective users
+![em1](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/40f3067d-2816-4f4b-9f65-27ecbfa2f26c)
+![em2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/d24844fa-69c7-4b27-83ce-97f3e12f7576)
+![em3](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768-b127-aedac23e0d96)
 
 
 ## 4.
