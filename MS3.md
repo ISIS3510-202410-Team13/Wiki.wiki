@@ -3,7 +3,7 @@
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/27117fab-ed6e-4c69-ac6a-ebec9029dab4)
 
 
-Problem Identification
+### Problem Identification
 
 * Limited Variety of Dietary Options
 * Disorganized and hard to access information
@@ -17,18 +17,18 @@ Problem Identification
 * Community Reviews: Enable users to leave reviews and ratings for restaurants, creating a community that generates more engagement and trust for the restaurants in the area.
 * Loyalty Programs Integration: Integrate loyalty programs for frequent customers, incentivizing exploration of diverse restaurants.
 
-Analyzing Potential Users
+### Analyzing Potential Users
 
 * Students: Primary users who seek convenient, diverse, and affordable dining options between classes.
 * Faculty and Staff: Users looking for diverse lunch choices and places to have meetings around university.
 * Visitors: Prospective students, parents, and guests seeking diverse experiences around the university.
 * Local Businesses: Users seeking to attract university community members and expand their customer base.
 
-Decision Process
+### Decision Process
 
 We choose to focus on Students as the primary user group for the solution. They represent a large demographic with significant dining needs and a willingness to explore new options. By addressing their needs, we can potentially create a solution that benefits other user groups as well, such as faculty, staff, and visitors.
 
-Further Considerations
+### Further Considerations
 
 * Accessibility: Ensure the app is user-friendly and accessible to all students, including those with disabilities.
 * Integration: Collaborate with local businesses to onboard diverse restaurants and ensure accurate information within the app.
