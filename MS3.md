@@ -14,10 +14,10 @@ Problem Identification
 
 Analyzing Potential Users
 
-Students: Primary users who seek convenient, diverse, and affordable dining options between classes.
-Faculty and Staff: Users looking for diverse lunch choices and places to have meetings around university.
-Visitors: Prospective students, parents, and guests seeking diverse experiences around the university.
-Local Businesses: Users seeking to attract university community members and expand their customer base.
+* Students: Primary users who seek convenient, diverse, and affordable dining options between classes.
+* Faculty and Staff: Users looking for diverse lunch choices and places to have meetings around university.
+* Visitors: Prospective students, parents, and guests seeking diverse experiences around the university.
+* Local Businesses: Users seeking to attract university community members and expand their customer base.
 
 Decision Process
 
