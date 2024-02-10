@@ -1,5 +1,12 @@
 ## 1. 
 
+Problem Identification
+
+* Limited Variety of Dietary Options
+* Disorganized and hard to access information
+* Food Safety Concerns
+* Inefficient Queue Management
+
 * Smart Recommendation System: Implement a data-driven recommendation feature to suggest diverse food options based on user preferences and location.
 * Interactive Map: Develop an interactive map displaying nearby restaurants with diverse eating options, allowing users to explore new places easily.
 * Community Reviews: Enable users to leave reviews and ratings for restaurants, creating a community that generates more engagement and trust for the restaurants in the area.
