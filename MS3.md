@@ -1,5 +1,8 @@
 ## 1. 
 
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/27117fab-ed6e-4c69-ac6a-ebec9029dab4)
+
+
 Problem Identification
 
 * Limited Variety of Dietary Options
