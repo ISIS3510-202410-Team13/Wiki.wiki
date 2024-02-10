@@ -26,10 +26,10 @@ We choose to focus on Students as the primary user group for the solution. They 
 Further Considerations
 
 * Accessibility: Ensure the app is user-friendly and accessible to all students, including those with disabilities.
-* Integration: Collaborate with local businesses to onboard diverse eateries and ensure accurate information within the app.
+* Integration: Collaborate with local businesses to onboard diverse restaurants and ensure accurate information within the app.
 * Feedback Loop: Implement a feedback mechanism to continually improve the app based on user suggestions and experiences.
 * Marketing Strategy: Develop a marketing plan to promote the app within the university community and attract users.
-Data Privacy: Prioritize user data privacy and security to build trust and compliance with regulations.
+* Data Privacy: Prioritize user data privacy and security to build trust and compliance with regulations.
 
 ## 2. Decision Process
 
