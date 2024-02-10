@@ -60,30 +60,30 @@ ttps://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768
 ## 5.
 Solution: University Gastronomy Hub App
 
-To address the challenges of the scattered and diverse gastronomic offerings around the university, we propose the development of a comprehensive mobile application – the University Gastronomy Hub App. This app aims to enhance the dining experience for students, administrators, and visitors by incorporating various features:
+To address the challenges of the diverse gastronomic offerings around the university, we propose the development of a mobile app – the University Gastronomy Hub App. This app aims to better the dining experience for students, administrators, and visitors by incorporating various features:
 
 1. **Interactive Map:**
-   - The app will include an interactive map that displays all dining establishments in and around the university campus. Users can find different options for breakfast, lunch, snacks, desserts, and coffee, fast and easy.
-   - Filters on the map allow users to find specific cuisines, price ranges, and dietary preferences, ensuring a tailored search experience.
+   - The app will include an interactive map that displays the majority of restaurants around the university campus. Users can find different options for breakfast, lunch, snacks, desserts, and coffee, fast and easy.
+   - Filters on the map allow users to find specific types of foods, price ranges, and dietary preferences, ensuring a personalized search experience.
 
 2. **Diverse Gastronomic Offerings:**
-   - The app will showcase a diverse range of dining establishments, encouraging users to explore new places and fostering the growth of establishments with potential.
-   - Regular updates and featured promotions will highlight special offerings, ensuring users to be aware of the variety available.
+   - The app will show a diverse range of restaurants, encouraging users to explore new places and giving new restaurants a chance to show their potential to students. 
+   - Regular updates and featured promotions will highlight special offers, showing users the variety available.
 
 3. **User-Based Recommendations:**
    - Users can rate and review their dining experiences, providing valuable feedback to others.
    - The app will use algorithms to generate personalized recommendations based on user's preferences, previous reviews, and dining history.
 
 4. **Loyalty Programs:**
-   - The app will integrate loyalty programs offered by participating establishments, rewarding users for their continued patronage.
-   - Users can earn points, discounts, or special offers for frequenting specific places, fostering loyalty among the university community.
+   - The app will integrate loyalty programs offered by participating establishments, rewarding users for their continued support.
+   - Users can earn points, discounts, or special offers for frequenting specific places, creating a sense of community.
 
 5. **Event and Promotion Notifications:**
    - Users will receive notifications about ongoing promotions, special events, and new additions to the gastronomic scene.
-   - This feature ensures users stay informed about exciting opportunities and encourages them to explore different dining options.
+   - This feature will make sure that users stay informed about opportunities and encourages them to explore different restaurants.
 
 6. **Community Engagement:**
-   - The app will include a social aspect, allowing users to connect with friends, share dining recommendations, and organize group outings.
-   - User-generated content, such as photos and reviews, will contribute to a vibrant and active community within the app.
+   - The app will include a social aspect, allowing users to connect with friends, share restaurant recommendations.
+   - User-generated content, such as photos and reviews, will contribute to create an active community within the app.
 
 By implementing these features, the University Gastronomy Hub App aims to overcome the current challenges, promote diversity, facilitate discovery, and enhance the overall dining experience for the university community and visitors.
