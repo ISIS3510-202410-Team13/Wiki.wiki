@@ -51,3 +51,4 @@
     - *Question:* To what extent does a lack of collaboration among local food establishments contribute to the limited diversity in gastronomic options?
     - *Justification:* This question aims to uncover potential underlying factors contributing to the current situation, emphasizing the importance of collaboration among businesses.
 
+## VD Map
