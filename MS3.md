@@ -43,9 +43,8 @@ In our daily life as students, we have witnessed how finding various places to e
 ## 3. Empathy Maps for different prospective users
 ![em1](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/40f3067d-2816-4f4b-9f65-27ecbfa2f26c)
 ![em2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/d24844fa-69c7-4b27-83ce-97f3e12f7576)
-![em3](h
+![em3](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768-b127-aedac23e0d96)
 ![em4](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/ee2cd3b9-2879-450c-a237-41b73873f6e9)
-ttps://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/79e363ac-4e03-4768-b127-aedac23e0d96)
 
 
 ## 4. Personas
