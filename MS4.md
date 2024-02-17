@@ -28,16 +28,16 @@ University Gastronomy Hub App: Discover, explore, and connect.
 ## 5 Business questions
 
 1. **Type 1: Exploratory Question**
-   - *Question:* What are the current trends in the food and beverage industry around university campuses?
-   - *Justification:* This type of question helps gather initial information to understand the general landscape and identify potential opportunities or challenges.
+   - *Question:* What are the current trends in the food industry around university campuses?
+   - *Justification:* This type of question helps us to get initial information to identify potential opportunities or challenges.
 
 2. **Type 2: Descriptive Question**
-   - *Question:* How many food establishments are currently operating around the university, and what types of cuisines do they predominantly offer?
-   - *Justification:* This question aims to provide a clear picture of the existing competition and the variety of cuisines available in the vicinity.
+   - *Question:* How many food establishments are currently operating around the university, and what types of cuisines do they offer?
+   - *Justification:* This question aims to provide a clear picture of the existing competition and the variety of cuisines available.
 
 3. **Type 3: Comparative Question**
    - *Question:* How does the diversity of gastronomic offerings around the university compare to other similar educational institutions in different regions?
-   - *Justification:* By comparing with other locations, you can assess whether the lack of diverse options is a localized issue or a broader trend.
+   - *Justification:* By comparing with other locations, we can check whether the lack of diverse options is a issue of the campus are or a more general trend.
 
 4. **Type 4: Causal Question**
    - *Question:* How has the lack of diverse gastronomic options impacted the growth and sustainability of food establishments around the university?
@@ -45,11 +45,11 @@ University Gastronomy Hub App: Discover, explore, and connect.
 
 5. **Type 5: Predictive Question**
    - *Question:* What strategies could be implemented to enhance the visibility and diversity of food businesses around the university in the next year?
-   - *Justification:* This forward-looking question aims to generate insights into potential solutions and strategies for improving the current situation.
+   - *Justification:* This  question aims to generate insights into potential solutions and strategies for improving the current situation.
 
 6. **Type 3: Comparative Question**
    - *Question:* How does the advertising and marketing approach of local food establishments compare to successful ones in similar university settings?
-   - *Justification:* By comparing advertising strategies, one can identify potential areas for improvement and innovation.
+   - *Justification:* By comparing advertising strategies, we can identify potential areas for improvement and innovation.
 
 7. **Type 2: Descriptive Question**
    - *Question:* What is the average foot traffic in different areas around the university, and how does it correlate with the success of food businesses in those locations?
@@ -65,6 +65,5 @@ University Gastronomy Hub App: Discover, explore, and connect.
 
 10. **Type 4: Causal Question**
     - *Question:* To what extent does a lack of collaboration among local food establishments contribute to the limited diversity in gastronomic options?
-    - *Justification:* This question aims to uncover potential underlying factors contributing to the current situation, emphasizing the importance of collaboration among businesses.
-
+    - *Justification:* This question aims to uncover factors contributing to the current situation, emphasizing the importance of collaboration among businesses.
 ## VD Map
