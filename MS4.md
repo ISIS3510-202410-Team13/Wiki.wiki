@@ -20,36 +20,36 @@ University Gastronomy Hub App: Discover, explore, and connect.
 
 ## 3 PAS
 
-Problema: Necesito encontrar lugares donde comer cerca a la universidad
-Alternativa: Empiezo a caminar por los alrededores de la uni, esperando encontrar el lugar ideal
+**Problema 1:** Necesito encontrar lugares donde comer cerca a la universidad\
+Alternativa: Empiezo a caminar por los alrededores de la uni, esperando encontrar el lugar ideal\
 Solución: Una aplicación que me muestre todos los restaurantes cerca a la uni
 
-Problema: Necesito encontrar un almuerzo barato cerca de la universidad
-Alternativa: Entro a todos los restaurantes cercanos y consulto sus precios
+**Problema 2:** Necesito encontrar un almuerzo barato cerca de la universidad\
+Alternativa: Entro a todos los restaurantes cercanos y consulto sus precios\
 Solución: Una aplicación que me muestre todas las opciones de comida cercanas y sus precios
 
-Problema: Estoy buscando opciones de comida saludable cerca de la universidad.
-Alternativa: Busco en línea restaurantes saludables, tratando de ver si alguno se adapta a lo que busco.
+**Problema 3:** Estoy buscando opciones de comida saludable cerca de la universidad.\
+Alternativa: Busco en línea restaurantes saludables, tratando de ver si alguno se adapta a lo que busco.\
 Solución: Una aplicación que me muestre opciones de comida saludable cerca de la universidad, con información detallada sobre los ingredientes y valor nutricional.
 
-Problema: Me gustaría reservar mesa en un restaurante cercano a la universidad para una ocasión especial, pero no sé cuáles están disponibles ni cómo reservar.
-Alternativa: Llamo a varios restaurantes cercanos para preguntar por su disponibilidad y su proceso de reserva manualmente.
+**Problema 4:** Me gustaría reservar mesa en un restaurante cercano a la universidad para una ocasión especial, pero no sé cuáles están disponibles ni cómo reservar.\
+Alternativa: Llamo a varios restaurantes cercanos para preguntar por su disponibilidad y su proceso de reserva manualmente.\
 Solución: Una aplicación que me permita realizar reservas en un restaurante de manera rápida y sencilla.
 
-Problema: Busco opciones de restaurantes cercanos a la universidad que sean amigables para grupos grandes o que ofrezcan reservas para eventos.
-Alternativa: Llamo a varios restaurantes para preguntar sobre su capacidad para grupos grandes y opciones de reserva para eventos, esto para tantos restaurantes como me sea posible.
+**Problema 5:** Busco opciones de restaurantes cercanos a la universidad que sean amigables para grupos grandes o que ofrezcan reservas para eventos.\
+Alternativa: Llamo a varios restaurantes para preguntar sobre su capacidad para grupos grandes y opciones de reserva para eventos, esto para tantos restaurantes como me sea posible.\
 Solución: Una aplicación que me permita hacer reservas en masa y también ponerme en contacto con el dueño para discutir el proceso para el evento.
 
-Problema: Quiero encontrar restaurantes cerca de la universidad que ofrezcan opciones de desayuno o almuerzo fuera de sus respectivas horas.
-Alternativa: Reviso en todos los restaurantes cercanos si tienen desayuno o almuerzo en estos horarios inconvenientes.
+**Problema 6:** Quiero encontrar restaurantes cerca de la universidad que ofrezcan opciones de desayuno o almuerzo fuera de sus respectivas horas.\
+Alternativa: Reviso en todos los restaurantes cercanos si tienen desayuno o almuerzo en estos horarios inconvenientes.\
 Solución: Una aplicación que me muestre la disponibilidad de diferentes elementos del menú en tiempo real, como por ejemplo el desayuno y el almuerzo.
 
-Problema: Quiero conocer la opinión de otros estudiantes sobre los restaurantes cercanos a la universidad antes de decidir dónde comer.
-Alternativa: Busco reseñas en línea o pregunto a conocidos sobre los lugares donde han comido.
+**Problema 7:** Quiero conocer la opinión de otros estudiantes sobre los restaurantes cercanos a la universidad antes de decidir dónde comer.\
+Alternativa: Busco reseñas en línea o pregunto a conocidos sobre los lugares donde han comido.\
 Solución: Una aplicación que me muestre reseñas y calificaciones de otros estudiantes sobre los restaurantes cercanos a la universidad.
 
-Problema: Necesito encontrar restaurantes cerca a la universidad que vendan un tipo de comida específica
-Alternativa: Busco en línea restaurantes que ofrezcan esa comida en esta área, o camino por la universidad esperando encontrar uno.
+**Problema 8:** Necesito encontrar restaurantes cerca a la universidad que vendan un tipo de comida específica\
+Alternativa: Busco en línea restaurantes que ofrezcan esa comida en esta área, o camino por la universidad esperando encontrar uno.\
 Solución: Una aplicación que me muestre dónde puedo comer este tipo específico de comida cerca a la universidad.
 
 ## 4 Context Canvas
