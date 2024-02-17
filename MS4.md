@@ -3,6 +3,6 @@
 
 ## 2 Analytics Persona
 
-![Persona6](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/eb41eb65-af50-4754-a156-86583346bb0a)
+![Persona6](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/85ab179e-3d79-43a3-b492-cc1867af2743)
 
 
