@@ -8,6 +8,8 @@
 ## 3 PAS
 
 ## 4 Context Canvas
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/d5042f76-c930-4e8c-8b36-ad26bab2b2eb)
+
 
 ## 5 Business questions
 
