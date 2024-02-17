@@ -1,5 +1,18 @@
 ## 1 Problem description & proposed solution
+**Problem**:
+Students lack a central platform to discover the diverse food scene around campus, missing out on hidden gems, preventing exploration.
 
+•	Scattered offerings make finding new options difficult and time-consuming.\
+•	No platform promotes diverse cuisines or supports new establishments.\
+•	Traditional marketing struggles to reach and engage students effectively.
+
+**Solution**:
+University Gastronomy Hub App: Discover, explore, and connect.
+
+•	Interactive map and filters personalize the search for breakfast, lunch, snacks, and more.\
+•	User reviews and recommendations guide you to delicious finds based on your preferences.\
+•	Loyalty programs and promotions reward exploration and support local businesses.\
+•	Social features let you connect with friends and share your culinary adventures.
 
 ## 2 Analytics Persona
 
