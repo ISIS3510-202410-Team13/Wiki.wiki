@@ -98,5 +98,5 @@ Solución: Una aplicación que me muestre dónde puedo comer este tipo específi
 10. **Type 4: Causal Question**
     - *Question:* To what extent does a lack of collaboration among local food establishments contribute to the limited diversity in gastronomic options?
     - *Justification:* This question aims to uncover factors contributing to the current situation, emphasizing the importance of collaboration among businesses.
-## VD Map
+## 6 VD Map
 ![vd_map ](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/640a5de8-bb3f-4694-8708-4561338c7a0a)
