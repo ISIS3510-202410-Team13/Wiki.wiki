@@ -65,4 +65,4 @@ By implementing these features, the University Gastronomy Hub App aims to overco
 **Revenue Model:**
 
 
-**Value proposal: **
+**Value proposal:**
