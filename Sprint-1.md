@@ -1,1 +1,68 @@
-a
+1.**Description of the problem:**
+
+Finding a good place to eat near campus shouldn't feel like a treasure hunt. Yet, that's the reality for many students at our university. The diverse food scene is scattered and confusing, making it tough to discover new options and hidden gems.
+
+This problematic comes with the following issues that need to be addressed:
+
+•	Information Overload: Menus are scattered across social media, websites, and outdated flyers. Sifting through this mess takes a lot of time that students could spend studying or socializing.
+
+•	Limited Discovery: There's no central platform to explore the variety of cuisines, price ranges, and dietary options available. Students often stick to their familiar spots, missing out on exciting new flavors and experiences.
+
+•	New Businesses Struggle to get into the scene: New restaurants struggle to attract customers due to fragmented marketing and lack of a central platform.
+
+•	Traditional Marketing Fails: Posters and flyers aren’t effective anymore. Students are looking for engaging and personalized recommendations, not generic promotions or unsolicited people telling me where to eat on the street. 
+
+
+
+This system comes with a lot of consequences:
+
+•	Students get stuck in a routine, eating the same food and missing out on culinary adventures.
+•	The food scene isn't changing much, so restaurants aren't coming up with new ideas or competing much.
+•	Everyone loses: Students are frustrated, businesses struggle, and the university community misses out on a vibrant eating experience.
+
+
+**Proposed Solution:** University Gastronomy Hub App. 
+
+To address the challenges of the diverse gastronomic offerings around the university, we propose the development of a mobile app – the University Gastronomy Hub App. This app aims to be a centralized platform that connects students with the diverse food scene, empowers discovery, and promotes a thriving culinary landscape for everyone.
+
+
+1.	Interactive Map:
+
+•	The app will include an interactive map that displays most restaurants around the university campus. Users can find different options for breakfast, lunch, snacks, desserts, and coffee, fast and easy.
+•	Filters on the map allow users to find specific types of foods, price ranges, and dietary preferences, ensuring a personalized search experience.
+
+2.	Diverse Gastronomic Offerings:
+
+•	The app will show a diverse range of restaurants, encouraging users to explore new places and giving new restaurants a chance to show their potential to students.
+•	Regular updates and featured promotions will highlight special offers, showing users the variety available.
+
+
+3.	User-Based Recommendations:
+
+•	Users can rate and review their dining experiences, providing valuable feedback to others.
+•	The app will use algorithms to generate personalized recommendations based on user's preferences, previous reviews, and dining history.
+
+
+
+4.	Loyalty Programs:
+
+•	The app will integrate loyalty programs offered by participating establishments, rewarding users for their continued support.
+•	Users can earn points, discounts, or special offers for frequenting specific places, creating a sense of community.
+
+5.	Event and Promotion Notifications:
+
+•	Users will receive notifications about ongoing promotions, special events, and new additions to the gastronomic scene.
+•	This feature will make sure that users stay informed about opportunities and encourages them to explore different restaurants.
+
+6.	Community Engagement:
+
+•	The app will include a social aspect, allowing users to connect with friends, share restaurant recommendations.
+•	User-generated content, such as photos and reviews, will contribute to create an active community within the app.
+
+By implementing these features, the University Gastronomy Hub App aims to overcome the current challenges, promote diversity, facilitate discovery, and enhance the overall dining experience for the university community and visitors.
+
+
+**Revenue Model:**
+
+
+**Value proposal: **
