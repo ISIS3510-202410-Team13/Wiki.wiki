@@ -345,4 +345,4 @@ Should the app integrate live table reservation functionalities or partner with 
 
 **Ethics:** 
 
-[ethics dfcruza](https://drive.google.com/file/d/1DARxevMnC9qdsM8vp-h-2KXnXclYThui/view?usp=sharing)
+[ethics](https://www.youtube.com/watch?v=btt_YhoBApc)
