@@ -1,71 +1,144 @@
-1.**Description of the problem:**
+## Description of the problem: 
 
-Finding a good place to eat near campus shouldn't feel like a treasure hunt. Yet, that's the reality for many students at our university. The diverse food scene is scattered and confusing, making it tough to discover new options and hidden gems.
+Finding a good place to eat near campus shouldn't feel like a treasure hunt. Yet, that's the reality for many students at our university. The diverse food scene is scattered and confusing, making it tough to discover new options and hidden gems. 
 
-This problematic comes with the following issues that need to be addressed:
+ 
 
-•	Information Overload: Menus are scattered across social media, websites, and outdated flyers. Sifting through this mess takes a lot of time that students could spend studying or socializing.
+This problematic comes with the following issues that need to be addressed: 
 
-•	Limited Discovery: There's no central platform to explore the variety of cuisines, price ranges, and dietary options available. Students often stick to their familiar spots, missing out on exciting new flavors and experiences.
+ 
 
-•	New Businesses Struggle to get into the scene: New restaurants struggle to attract customers due to fragmented marketing and lack of a central platform.
+* Information Overload: Menus are scattered across social media, websites, and outdated flyers. Sifting through this mess takes a lot of time that students could spend studying or socializing. 
 
-•	Traditional Marketing Fails: Posters and flyers aren’t effective anymore. Students are looking for engaging and personalized recommendations, not generic promotions or unsolicited people telling me where to eat on the street. 
+ 
 
+* Limited Discovery: There's no central platform to explore the variety of cuisines, price ranges, and dietary options available. Students often stick to their familiar spots, missing out on exciting new flavors and experiences. 
 
+ 
 
-This system comes with a lot of consequences:
+* New Businesses Struggle to get into the scene: New restaurants struggle to attract customers due to fragmented marketing and lack of a central platform. 
 
-•	Students get stuck in a routine, eating the same food and missing out on culinary adventures.
-•	The food scene isn't changing much, so restaurants aren't coming up with new ideas or competing much.
-•	Everyone loses: Students are frustrated, businesses struggle, and the university community misses out on a vibrant eating experience.
+ 
 
+* Traditional Marketing Fails: Posters and flyers aren’t effective anymore. Students are looking for engaging and personalized recommendations, not generic promotions or unsolicited people telling me where to eat on the street.  
 
-**Proposed Solution:** University Gastronomy Hub App. 
+ 
+This system comes with a lot of consequences: 
 
-To address the challenges of the diverse gastronomic offerings around the university, we propose the development of a mobile app – the University Gastronomy Hub App. This app aims to be a centralized platform that connects students with the diverse food scene, empowers discovery, and promotes a thriving culinary landscape for everyone.
+ 
 
+* Students get stuck in a routine, eating the same food and missing out on culinary adventures. 
 
-1.	Interactive Map:
+* The food scene isn't changing much, so restaurants aren't coming up with new ideas or competing much. 
 
-•	The app will include an interactive map that displays most restaurants around the university campus. Users can find different options for breakfast, lunch, snacks, desserts, and coffee, fast and easy.
-•	Filters on the map allow users to find specific types of foods, price ranges, and dietary preferences, ensuring a personalized search experience.
+* Everyone loses: Students are frustrated, businesses struggle, and the university community misses out on a vibrant eating experience. 
 
-2.	Diverse Gastronomic Offerings:
+ 
 
-•	The app will show a diverse range of restaurants, encouraging users to explore new places and giving new restaurants a chance to show their potential to students.
-•	Regular updates and featured promotions will highlight special offers, showing users the variety available.
+ 
+### Proposed Solution: University Gastronomy Hub App.  
 
+ 
 
-3.	User-Based Recommendations:
+To address the challenges of the diverse gastronomic offerings around the university, we propose the development of a mobile app – the University Gastronomy Hub App. This app aims to be a centralized platform that connects students with the diverse food scene, empowers discovery, and promotes a thriving culinary landscape for everyone. 
 
-•	Users can rate and review their dining experiences, providing valuable feedback to others.
-•	The app will use algorithms to generate personalized recommendations based on user's preferences, previous reviews, and dining history.
+ 
 
+ 
 
+* Interactive Map: 
 
-4.	Loyalty Programs:
+ 
 
-•	The app will integrate loyalty programs offered by participating establishments, rewarding users for their continued support.
-•	Users can earn points, discounts, or special offers for frequenting specific places, creating a sense of community.
+The app will include an interactive map that displays most restaurants around the university campus. Users can find different options for breakfast, lunch, snacks, desserts, and coffee, fast and easy. 
 
-5.	Event and Promotion Notifications:
+Filters on the map allow users to find specific types of foods, price ranges, and dietary preferences, ensuring a personalized search experience. 
 
-•	Users will receive notifications about ongoing promotions, special events, and new additions to the gastronomic scene.
-•	This feature will make sure that users stay informed about opportunities and encourages them to explore different restaurants.
+ 
 
-6.	Community Engagement:
+* Diverse Gastronomic Offerings: 
 
-•	The app will include a social aspect, allowing users to connect with friends, share restaurant recommendations.
-•	User-generated content, such as photos and reviews, will contribute to create an active community within the app.
+ 
 
-By implementing these features, the University Gastronomy Hub App aims to overcome the current challenges, promote diversity, facilitate discovery, and enhance the overall dining experience for the university community and visitors.
+1. The app will show a diverse range of restaurants, encouraging users to explore new places and giving new restaurants a chance to show their potential to students. 
 
+2. Regular updates and featured promotions will highlight special offers, showing users the variety available. 
 
-**Revenue Model:**
+ 
 
+ 
 
-**Value proposal:**
+* User-Based Recommendations: 
+
+ 
+
+1. Users can rate and review their dining experiences, providing valuable feedback to others. 
+
+2. The app will use algorithms to generate personalized recommendations based on user's preferences, previous reviews, and dining history. 
+
+ 
+
+ 
+
+ 
+
+* Loyalty Programs: 
+
+ 
+
+1. The app will integrate loyalty programs offered by participating establishments, rewarding users for their continued support. 
+
+2. Users can earn points, discounts, or special offers for frequenting specific places, creating a sense of community. 
+
+ 
+
+* Event and Promotion Notifications: 
+
+ 
+
+1. Users will receive notifications about ongoing promotions, special events, and new additions to the gastronomic scene. 
+
+2. This feature will make sure that users stay informed about opportunities and encourages them to explore different restaurants. 
+
+ 
+
+* Community Engagement: 
+
+ 
+
+1. The app will include a social aspect, allowing users to connect with friends, share restaurant recommendations. 
+
+2. User-generated content, such as photos and reviews, will contribute to create an active community within the app. 
+
+ 
+
+By implementing these features, the University Gastronomy Hub App aims to overcome the current challenges, promote diversity, facilitate discovery, and enhance the overall dining experience for the university community and visitors. 
+
+ 
+
+ 
+
+### Revenue Model: 
+
+The application’s revenue model will be based in two parts: 
+
+ 
+
+* Search Engine Priority: This is a paid service that will be offered to all of the available restaurants, this service will make it so that, in exchange for a monthly fee, the paying restaurant will be shown at the top of the restaurant search page, which will guarantee that more people will eat at that restaurant. 
+
+* In-app advertising: In-app advertising space will be offered not only for restaurants but also for other brands, these ads will be seen in different parts of the app and will be charged monthly to continue showing them. 
+
+ 
+
+ 
+
+ 
+
+### Value proposal:  
+
+ 
+
+This application’s main value proposal is that it will help restaurants to be able to engage with their clients in ways that aren’t possible in another applications, our proposal will be able to let students make reservations at their favorite restaurants, and will allow them to have access to special discounts available through the app.  Students will also be able to share their opinions on different restaurants through the recommendations section of the application. The students themselves will be able to find restaurants near them and will have access to filters that will allow them to find restaurants that serve the specific thing they need.
 
 **Ethics:** 
 
