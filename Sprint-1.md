@@ -208,6 +208,25 @@ This application’s main value proposal is that it will help restaurants to be 
 
 ![305597657-f638cf8b-16f2-4ca7-9704-c46dfb56e2a6](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/bb283354-3fd7-4431-91e8-3d32ac5b7222)
 
+## Personas 
+
+### Prospective Personas
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/0d450878-3b60-478b-af2b-8be1b4f2109d)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/23aa1a1a-5030-40f4-b695-b7e659ee04a8)
+### Analytics Persona
+![Persona6](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/6902c30a-834b-495e-9ef0-6952cae70cee)
+
+## Empathy Maps
+![em1](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/90106688-50d3-48bc-931c-313958934773)
+![em2](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/985b9675-0c93-4a7f-ad28-50ccf46c710f)
+![em3](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/3dca719a-1ffc-4ba4-bffe-30d600ac49d9)
+![em4](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/47646bc5-9894-4f88-9c22-987d13a59455)
+
+
+
+
+
+
 
 **Ethics:** 
 
