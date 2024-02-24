@@ -204,6 +204,10 @@ This application’s main value proposal is that it will help restaurants to be 
 
 * Solution: An app that shows me where I can eat this specific type of food near the university. 
 
+## Context Canvas
+
+
+
 **Ethics:** 
 
 [ethics dfcruza](https://drive.google.com/file/d/1DARxevMnC9qdsM8vp-h-2KXnXclYThui/view?usp=sharing)
