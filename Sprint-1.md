@@ -206,6 +206,7 @@ This application’s main value proposal is that it will help restaurants to be 
 
 ## Context Canvas
 
+![305597657-f638cf8b-16f2-4ca7-9704-c46dfb56e2a6](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/bb283354-3fd7-4431-91e8-3d32ac5b7222)
 
 
 **Ethics:** 
