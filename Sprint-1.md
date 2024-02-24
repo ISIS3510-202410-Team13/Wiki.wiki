@@ -8,19 +8,19 @@ This problematic comes with the following issues that need to be addressed:
 
  
 
-* Information Overload: Menus are scattered across social media, websites, and outdated flyers. Sifting through this mess takes a lot of time that students could spend studying or socializing. 
+* **Information Overload:** Menus are scattered across social media, websites, and outdated flyers. Sifting through this mess takes a lot of time that students could spend studying or socializing. 
 
  
 
-* Limited Discovery: There's no central platform to explore the variety of cuisines, price ranges, and dietary options available. Students often stick to their familiar spots, missing out on exciting new flavors and experiences. 
+* **Limited Discovery:** There's no central platform to explore the variety of cuisines, price ranges, and dietary options available. Students often stick to their familiar spots, missing out on exciting new flavors and experiences. 
 
  
 
-* New Businesses Struggle to get into the scene: New restaurants struggle to attract customers due to fragmented marketing and lack of a central platform. 
+* **New Businesses Struggle to get into the scene:** New restaurants struggle to attract customers due to fragmented marketing and lack of a central platform. 
 
  
 
-* Traditional Marketing Fails: Posters and flyers aren’t effective anymore. Students are looking for engaging and personalized recommendations, not generic promotions or unsolicited people telling me where to eat on the street.  
+* **Traditional Marketing Fails:** Posters and flyers aren’t effective anymore. Students are looking for engaging and personalized recommendations, not generic promotions or unsolicited people telling me where to eat on the street.  
 
  
 This system comes with a lot of consequences: 
@@ -270,7 +270,65 @@ Should the app integrate live table reservation functionalities or partner with 
 
 2. Do app crashes or slow loading times correlate with specific features or user demographics, and how can these insights be used to improve app performance and user experience? (combines type 1 and type 2)  
 
+## Functional Scenarios
 
+### Scenario 1: Finding a Quick Lunch Option 
+
+ 
+
+**What Sara is doing:** Sara is on her way to class and feeling hungry. She opens the University Gastronomy Hub App. 
+
+ 
+
+**System reaction:** The app displays her current location and lists nearby restaurants sorted by distance. Sara can filter by cuisine type, price range, and dietary restrictions. 
+
+ 
+
+**Execution context:** Time is limited, so Sara wants to find a quick option within walking distance. She filters for "Quick Bites" under $20.000 pesos. 
+
+ 
+
+**Outcome:** Sara quickly finds a nearby sandwich shop with good reviews and selects it. She views the menu, checks the estimated wait time, and navigates to the restaurant using the integrated map. 
+
+ 
+
+### Scenario 2: Exploring New Cuisine for Dinner 
+
+ 
+
+**What Sara is doing:** Sara wants to try something different for dinner and is open to exploring new cuisines. 
+
+ 
+
+**System reaction:** The app suggests personalized recommendations based on Sara's previous searches and ratings. She can also browse the "Explore" section with curated lists of restaurants by cuisine type, trending dishes, and hidden gems. 
+
+ 
+
+**Execution context:** Sara has more time for dinner and is willing to spend a bit more. She wants something unique and with a good atmosphere. 
+
+ 
+
+**Outcome:** Sara discovers a Korean restaurant she hasn't tried before. She reads positive reviews, checks photos, and sees that it offers vegetarian options. She decides to go, uses the app to reserve a table, and gets directions. 
+
+ 
+
+### Scenario 3: Utilizing Loyalty Programs and Promotions 
+
+ 
+
+**What Sara is doing:** Sara frequently visits her favorite pizza place but doesn't know if they offer a loyalty program. 
+
+ 
+
+**System reaction:** The app shows the restaurant's profile, including any available loyalty programs or ongoing promotions. Sara can see how many points she has accumulated and redeem them for rewards. 
+
+ 
+
+**Execution context:** Sara sees a special offer for a discounted pizza combo and decides to order through the app. 
+
+ 
+
+**Outcome:** Sara saves money on her order and earns loyalty points towards future rewards. 
 
 
 
