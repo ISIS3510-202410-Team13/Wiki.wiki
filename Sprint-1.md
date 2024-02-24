@@ -66,3 +66,7 @@ By implementing these features, the University Gastronomy Hub App aims to overco
 
 
 **Value proposal:**
+
+**Ethics:** 
+
+[ethics dfcruza](https://drive.google.com/file/d/1DARxevMnC9qdsM8vp-h-2KXnXclYThui/view?usp=sharing)
