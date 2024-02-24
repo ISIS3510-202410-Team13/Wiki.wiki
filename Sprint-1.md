@@ -270,6 +270,10 @@ Should the app integrate live table reservation functionalities or partner with 
 
 2. Do app crashes or slow loading times correlate with specific features or user demographics, and how can these insights be used to improve app performance and user experience? (combines type 1 and type 2)  
 
+## VD Map
+![VD map](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/4bab857a-b7bf-4795-afab-e4ddc7d83e90)
+
+
 ## Functional Scenarios
 
 ### Scenario 1: Finding a Quick Lunch Option 
