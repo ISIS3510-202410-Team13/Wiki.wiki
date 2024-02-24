@@ -140,6 +140,70 @@ The application’s revenue model will be based in two parts:
 
 This application’s main value proposal is that it will help restaurants to be able to engage with their clients in ways that aren’t possible in another applications, our proposal will be able to let students make reservations at their favorite restaurants, and will allow them to have access to special discounts available through the app.  Students will also be able to share their opinions on different restaurants through the recommendations section of the application. The students themselves will be able to find restaurants near them and will have access to filters that will allow them to find restaurants that serve the specific thing they need.
 
+## Problems - Alternatives - Solutions
+
+1. Problem 1: I need to find places to eat near the university. 
+
+* Alternative: I start walking around the surroundings of the uni, hoping to find the ideal place. 
+
+* Solution: An app that shows me all the restaurants near the uni 
+
+ 
+
+2. Problem 2: I need to find a cheap lunch near the university. 
+
+* Alternative: I enter all nearby restaurants and check their prices. 
+
+* Solution: An application that shows me all the nearby food options and their prices. 
+
+ 
+
+3. Problem 3: I am looking for healthy food options near the university. 
+
+* Alternative: I search online for healthy restaurants, trying to see if any fit what I am looking for. 
+
+* Solution: An app that shows me healthy food options near the university, with detailed information about ingredients and nutritional value. 
+
+ 
+
+4. Problem 4: I would like to reserve a table at a restaurant near the university for a special occasion, but I don't know which ones are available or how to make a reservation. 
+
+* Alternative: I call several nearby restaurants to inquire about their availability and their reservation process manually. 
+
+* Solution: An application that allows me to make restaurant reservations quickly and easily. 
+
+ 
+
+5. Problem 5: I look for restaurant options near the university that are friendly to large groups or offer reservations for events. 
+
+* Alternative: I call several restaurants to inquire about their large group capacity and reservation options. 
+
+* Solution: An app that allows me to make bulk reservations and contact the owner to discuss the process for the event. 
+
+ 
+
+6. Problem 6: I want to find restaurants near the university that offer breakfast or lunch options outside of their respective hours. 
+
+* Alternative: I check all nearby restaurants to see if they have breakfast or lunch at these inconvenient times. 
+
+* Solution: An application that shows me the availability of different menu items in real time, such as breakfast and lunch. 
+
+ 
+
+7. Problem 7: I want to know what other students think about restaurants near the university before I decide where to eat. 
+
+* Alternative: I look for online reviews or ask acquaintances about places they have eaten. 
+
+* Solution: An app that shows me reviews and ratings from other students about restaurants near the university. 
+
+ 
+
+8. Problem 8: I need to find restaurants near the university that sell a specific type of food. 
+
+* Alternative: I search online for restaurants that offer that food in this area, or I walk around the university hoping to find one. 
+
+* Solution: An app that shows me where I can eat this specific type of food near the university. 
+
 **Ethics:** 
 
 [ethics dfcruza](https://drive.google.com/file/d/1DARxevMnC9qdsM8vp-h-2KXnXclYThui/view?usp=sharing)
