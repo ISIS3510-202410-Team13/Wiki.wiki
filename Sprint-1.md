@@ -330,6 +330,11 @@ Should the app integrate live table reservation functionalities or partner with 
 
 **Outcome:** Sara saves money on her order and earns loyalty points towards future rewards. 
 
+##Quality scenarios
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/cb612074-aaef-4325-9141-ba40e0792bbc)
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/eeaba22e-6102-4753-a1b4-580ae0e599d8)
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/fd4e682e-a3ad-4bc7-9853-dfc68545c5e7)
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/b951f914-ba9f-4023-a59f-9598c0b37399)
 
 
 **Ethics:** 
