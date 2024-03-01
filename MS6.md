@@ -1,5 +1,5 @@
 1. 
-2. (i) colour palette:\ 
+2. (i) colour palette: 
 (ii) fonts:\
 (iii) icons and images:\
 (iv) UI prototype:\
