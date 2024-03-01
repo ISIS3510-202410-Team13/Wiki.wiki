@@ -1,6 +1,6 @@
 1. 
-2. (i) colour palette:\
-(ii) fonts:\
-(iii) icons and images:\
-(iv) UI prototype:\
-(v) navigational patterns:
+2. (i) **Colour Palette**:\
+(ii) **Fonts**:\
+(iii) **Icons and Images**:\
+(iv) **UI Prototype**:\
+(v) **Navigational Patterns**:
