@@ -18,7 +18,7 @@ https://www.figma.com/file/5prJcDySga5F3j4OnE7o43/Material-Design-Icons-(Communi
 Small sample of icons:
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/6ac1d889-a9ef-4688-a027-a8b9313d4761)
 
-For the images within the app we decided we will use unsplash.com, this website offers royalty free stock images we can use if we need to add placeholder images. in the case of images of restaurantes (logos, photos of food, etc), this will be managed according to their policies.
+For the images within the app we decided we will use https://www.unsplash.com, this website offers royalty free stock images we can use if we need to add placeholder images. in the case of images of restaurantes (logos, photos of food, etc), this will be managed according to their policies.
 
 
 
