@@ -3,9 +3,8 @@
 2. Now we will present the design considerations for the University Gastronomy Hub App, an app that aims to connect students with the gastronomic offer near the university. We will present the proposed color palette, font selection, icons and images to be used, the UI prototype and navigation patterns that will contribute to a user-friendly and visually appealing application.
 
 (i) **Colour Palette**: ![Color Pallete U  Gastronomic Hub App](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/c56a8b23-264a-40cd-ace0-d5e0d158bbe8)
- \
 
-The color palette of the application will revolve around a light blue base (#8ecae6), which evokes a sense of calm and confidence. It will be complemented by a vibrant blue (#219ebc) to add depth and energy. Dark blue (#023047) will be used in moderation in accents and text to create contrast and enhance legibility. To represent the feeling or need to eat, a shade of orange (#ffb703) and a more intense orange (#fb8500) will be used as highlights. This combination is intended to create a balanced and attractive visual experience for the user.
+The color palette of the app will revolve around a light blue base (#8ecae6), which evokes a sense of calm and confidence. It will be complemented by a vibrant blue (#219ebc) to add depth and energy. Dark blue (#023047) will be used in moderation in accents and text to create contrast and enhance legibility. To represent the feeling or need to eat, a shade of orange (#ffb703) and a more intense orange (#fb8500) will be used as highlights. This combination is intended to create a balanced and attractive visual experience for the user.
 
 (ii) **Fonts**:\
 (iii) **Icons and Images**:\
