@@ -24,3 +24,5 @@ For the images within the app we decided we will use https://www.unsplash.com, t
 
 (iv) **UI Prototype**:\
 (v) **Navigational Patterns**:
+
+The app will prioritize intuitive navigation patterns to allow users to find the desired information with ease. A top navigation bar will provide quick access to essential sections like "App Menu" (burger menu icon), "location change", "Quick search" and "My Profile,"  This search bar will allow users to search for specific restaurants, cuisines, or keywords for a faster and more targeted search experience. 
