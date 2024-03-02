@@ -10,6 +10,17 @@ The color palette of the app will revolve around a light blue base (#8ecae6), wh
 
 For optimal readability and user experience, the app will employ a clean and modern sans-serif font as its primary typeface, in this case we will use **Roboto**, this font offers excellent legibility across various screen sizes and devices, ensuring users can comfortably navigate the app. Additionally, specific sections like restaurant descriptions and user reviews might benefit from a playful and food-related font so we chose to go with a font called **Appetite** to add a unique touch and personality to the app.
 
-(iii) **Icons and Images**:\
+(iii) **Icons and Images**:
+
+For the different icons  we decided we will use the different Material 3 Design kit offer. This is the catalogue they offer:
+https://www.figma.com/file/5prJcDySga5F3j4OnE7o43/Material-Design-Icons-(Community)?type=design&node-id=2402-2207&mode=design&t=gROzg4fjf4O2Yh0X-0
+
+Small sample of icons:
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269646/6ac1d889-a9ef-4688-a027-a8b9313d4761)
+
+For the images within the app we decided we will use unsplash.com, this website offers royalty free stock images we can use if we need to add placeholder images. in the case of images of restaurantes (logos, photos of food, etc), this will be managed according to their policies.
+
+
+
 (iv) **UI Prototype**:\
 (v) **Navigational Patterns**:
