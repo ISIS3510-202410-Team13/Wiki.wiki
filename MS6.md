@@ -8,7 +8,7 @@ The color palette of the app will revolve around a light blue base (#8ecae6), wh
 
 (ii) **Fonts**: 
 
-For optimal readability and user experience, the app will employ a clean and modern sans-serif font as its primary typeface, in this case we will use Roboto, this font offers excellent legibility across various screen sizes and devices, ensuring users can comfortably navigate the app. Additionally, specific sections like restaurant descriptions and user reviews might benefit from a playful and food-related font so we chose to go with  Appetite font to add a unique touch and personality to the app.
+For optimal readability and user experience, the app will employ a clean and modern sans-serif font as its primary typeface, in this case we will use **Roboto**, this font offers excellent legibility across various screen sizes and devices, ensuring users can comfortably navigate the app. Additionally, specific sections like restaurant descriptions and user reviews might benefit from a playful and food-related font so we chose to go with a font called **Appetite** to add a unique touch and personality to the app.
 
 (iii) **Icons and Images**:\
 (iv) **UI Prototype**:\
