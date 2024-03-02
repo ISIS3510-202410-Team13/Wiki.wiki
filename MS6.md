@@ -6,7 +6,10 @@
 
 The color palette of the app will revolve around a light blue base (#8ecae6), which evokes a sense of calm and confidence. It will be complemented by a vibrant blue (#219ebc) to add depth and energy. Dark blue (#023047) will be used in moderation in accents and text to create contrast and enhance legibility. To represent the feeling or need to eat, a shade of orange (#ffb703) and a more intense orange (#fb8500) will be used as highlights. This combination is intended to create a balanced and attractive visual experience for the user.
 
-(ii) **Fonts**:\
+(ii) **Fonts**: 
+
+For optimal readability and user experience, the app will employ a clean and modern sans-serif font as its primary typeface, in this case we will use Roboto, this font offers excellent legibility across various screen sizes and devices, ensuring users can comfortably navigate the app. Additionally, specific sections like restaurant descriptions and user reviews might benefit from a playful and food-related font so we chose to go with  Appetite font to add a unique touch and personality to the app.
+
 (iii) **Icons and Images**:\
 (iv) **UI Prototype**:\
 (v) **Navigational Patterns**:
