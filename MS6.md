@@ -23,6 +23,16 @@ For the images within the app we decided we will use https://www.unsplash.com, t
 
 
 (iv) **UI Prototype**:\
+
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/19b2ea17-fcf5-432b-9f8e-8e5f10e5c937)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/44e5b3b7-e082-4c0a-b691-1c71897eaf65)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/57d75937-712a-4452-9be3-84991cd9ac2b)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/aed48340-14c3-437e-91ad-c3665d2b1de6)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/27dfc9ac-2dda-4f98-9cef-72ada3ff8b86)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/2da9f551-7e20-4194-950f-0bf30e4e8018)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/5e1b768a-6541-427f-830f-fbd302dc4681)
+
+
 (v) **Navigational Patterns**:
 
 The app will prioritize intuitive navigation patterns to allow users to find the desired information with ease. A top navigation bar will provide quick access to essential sections like "App Menu" (burger menu icon), "location change", "Quick search" and "My Profile,"  This search bar will allow users to search for specific restaurants, cuisines, or keywords for a faster and more targeted search experience. 
