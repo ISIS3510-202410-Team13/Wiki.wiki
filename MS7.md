@@ -1,4 +1,4 @@
-# MS6 RECAP
+## MS6 RECAP
 
 1. **Value Proposition**: Our application simplifies the lives of students and the entire university community by offering a platform where they can learn about all the gastronomic offerings, discounts and obtain recommendations for all types of food and restaurants. With a friendly interface and advanced functionalities, it allows restaurants around all educational centers to benefit from being promoted and having a direct channel where they can offer their meals and be able to attend to all the reviews from the community while having a varied and healthy offer of food for everyone.
 
@@ -33,7 +33,7 @@ The app will prioritize intuitive navigation patterns to allow users to find the
 The smart features help us to generate value by allowing us to make unique things that will differnetiate our app from all of the other ones. Adding to the value proposition of our app.
 Now, for the CAS features, these can help us generate more user-tailored data by reading into the users' sensors, for instance, getting their location so that we can point them to the nearest restaurant.
 
-###  Views
+###  Our proposed Views
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/b043ef6f-a966-427b-b252-6b07e0ecc1bd)
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/4305047b-f128-4325-8abd-074f7d7256b6)
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/1ba5381d-b8ee-4edf-9931-60316fbcb48e)
