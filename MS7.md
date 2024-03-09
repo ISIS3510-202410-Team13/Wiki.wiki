@@ -30,8 +30,13 @@ The app will prioritize intuitive navigation patterns to allow users to find the
 
 ### How do the smart features help me to generate value?, How do the CAS features help me to generate value?
 
-The smart features help us to generate value by allowing us to make unique things that will differnetiate our app from all of the other ones. Adding to the value proposition of our app.
-Now, for the CAS features, these can help us generate more user-tailored data by reading into the users' sensors, for instance, getting their location so that we can point them to the nearest restaurant.
+Our app goes beyond simply listing restaurants. We leverage smart features and a context-aware system to create a personalized and engaging experience for students and a powerful marketing tool for restaurants. 
+
+Our recommendation service uses user preferences and location to suggest diverse food options, saving students time and frustration.  An interactive map helps them discover new places, while community reviews build trust and encourage exploration. Loyalty program integration incentivizes students to try different restaurants, benefiting both students and participating restaurants.
+
+CAS goes beyond security to personalize the app experience. Imagine recommendations that adjust based on the time of day, suggesting a coffee shop in the morning or highlighting lunch specials. CAS can even factor in weather, recommending delivery options on rainy days. Students with accessibility needs can enjoy a customized interface, while battery optimization ensures the app doesn't drain their phone on long days.
+
+This combination of smart features and a context-aware system makes our app a win-win for everyone involved. Students save time and discover new favorites, while restaurants gain valuable exposure and loyal customers.
 
 ###  Our proposed Views
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/b043ef6f-a966-427b-b252-6b07e0ecc1bd)
