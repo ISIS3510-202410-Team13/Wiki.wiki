@@ -38,6 +38,8 @@ CAS goes beyond security to personalize the app experience. Imagine recommendati
 
 This combination of smart features and a context-aware system makes our app a win-win for everyone involved. Students save time and discover new favorites, while restaurants gain valuable exposure and loyal customers.
 
+Figma Link if needed to check prototype: https://www.figma.com/file/rMjU9DWloqM2cdZEkFOiid/Material-3-Design-Kit-(Community)?type=design&node-id=54795-26269&mode=design&t=asTEkwB0rwlrL0D4-0
+
 ###  Our proposed Views
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/b043ef6f-a966-427b-b252-6b07e0ecc1bd)
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/4305047b-f128-4325-8abd-074f7d7256b6)
