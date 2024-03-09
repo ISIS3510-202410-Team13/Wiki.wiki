@@ -4,7 +4,7 @@
 The smart features help us to generate value by allowing us to make unique things that will differnetiate our app from all of the other ones. Adding to the value proposition of our app.
 Now, for the CAS features, these can help us generate more user-tailored data by reading into the users' sensors, for instance, getting their location so that we can point them to the nearest restaurant.
 
-###  Mockups
+###  Views
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/b043ef6f-a966-427b-b252-6b07e0ecc1bd)
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/4305047b-f128-4325-8abd-074f7d7256b6)
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60269682/1ba5381d-b8ee-4edf-9931-60316fbcb48e)
