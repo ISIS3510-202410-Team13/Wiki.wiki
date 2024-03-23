@@ -54,6 +54,8 @@
 ## Architectural design rationale
 
 ![DiagramaBackend drawio(1)](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/aa463594-e2cc-4412-b9f6-42167bb645d6)
+
+
 In this proposed diagram for the application's backend we can note the following:
 
 First, the only connection between the data layer and the application layer is the DB access manager component, while this is not noted in the diagram itself, this component is a Singleton, meaning that only one instance of this component will be executed through the application.
