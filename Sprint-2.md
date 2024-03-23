@@ -47,6 +47,12 @@ Should the app integrate live table reservation functionalities or partner with 
 2. Do app crashes or slow loading times correlate with specific features or user demographics, and how can these insights be used to improve app performance and user experience? (combines type 1 and type 2)
 
 ## Implemented Functionalities
+* Application Login
+* Map View
+* Search and filter Tab
+* Home page
+* Restaurant details view
+
 
 ## Analytics pipeline
 
