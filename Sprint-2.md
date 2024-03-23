@@ -62,6 +62,31 @@ Moving on, we can see Repositories that communicate with these DAOs, one for eve
 
 Finally, in the service layer we have two services, one for the restaurants and one for the users, this time we only have two since reviews can be seen both from the side of the restaurants and the side of the users.
 
+
+### Design Patterns and Tactics:
+#### Model-View-ViewModel (MVVM):
+
+* Separation of the presentation layer from the business logic and data model.
+
+* Decoupling UI components from underlying data and logic.
+
+#### Data Access Object (DAO) Pattern:
+
+* Abstraction of the data access logic and unified interface for accessing data.
+
+* We enhance flexibility and maintainability by decoupling data access code from the rest of the application.
+
+Authentication and Authorization:
+
+* Usage of Firebase Authentication for secure user authentication and authorization.
+
+* Future implementation of role-based access control (RBAC) to restrict access to certain features or data based on user roles.
+
+#### Analytics and Performance Monitoring:
+
+* Integration with Firebase Analytics for tracking user interactions, app usage, and performance metrics.
+
+
 ## Ethics video
 
 Team 14 Ethics video: [Go to video](https://youtu.be/r3xjOd3fynE)
