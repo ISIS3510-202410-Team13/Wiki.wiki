@@ -4,6 +4,14 @@
 
 1. How do users currently search for restaurants? Are filters being used effectively, and which filters are used most often?  
 
+### Type 4 Questions (Benefits from Data) 
+
+1. Can user data and app usage patterns be used to identify trending cuisines or hidden popularities among specific student groups? 
+
+
+========================================================================
+
+
 ### Type 3 Questions (New or Deprecated/Updated Features): 
 
 Would implementing personalized recommendations based on user history and preferences be valuable, and if so, what algorithms/data points would be most effective? 
@@ -12,12 +20,6 @@ Should the app integrate live table reservation functionalities or partner with 
 
 
 2. Could adding dietary restriction filters and allergen information improve user experience and attract wider user demographics? 
-
- 
-
-### Type 4 Questions (Benefits from Data) 
-
-1. Can user data and app usage patterns be used to identify trending cuisines or hidden popularities among specific student groups? 
 
 2. Can app data be anonymized and aggregated to provide valuable insights to participating restaurants about user preferences and optimize their offerings? 
 
