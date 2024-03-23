@@ -39,3 +39,7 @@ Moving to the right, we can see DAOs for the most important parts of our applica
 Moving on, we can see Repositories that communicate with these DAOs, one for everything related to the restaurants, another one for everything related to the users, and finally, one for everything related to the reviews, given that these are complex enough for them to need their own repository to be managed.
 
 Finally, in the service layer we have two services, one for the restaurants and one for the users, this time we only have two since reviews can be seen both from the side of the restaurants and the side of the users.
+
+## Ethics video
+
+Team 14 Ethics video: [Go to video](https://youtu.be/r3xjOd3fynE)
