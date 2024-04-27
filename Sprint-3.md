@@ -35,6 +35,10 @@ When the users logs in, they have the option that when they log in they can use 
 
 * Usage of local storage to store the users login form credentials when they decide to use fingerprint instead of filling the login form with the credentials.
 * Saving the user preferences (e.g. is vegan?, distance prefered?, price range? etc.)
+* Usage of local storage for the user preferences so that restaurants are shown based on those preferences, here is the implementation method for the local storage in Kotlin: 
+
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/ec975ff7-33bd-4140-bde1-7857cd682d14)
+
 
 ## Multithreading strategies
 
@@ -47,6 +51,7 @@ When the users logs in, they have the option that when they log in they can use 
 
 * Using cache and firestore conection statuses, in case an user performs registration operation and there's no internet connection this operation is performed right when the user gets internet connection again.
 
-*
+* using local storage in case there is no internet connection when the user performs the preferences registry this allows the app to push the data to Firestore when the user has internet connection again.
 
 ## Ethics video
+
