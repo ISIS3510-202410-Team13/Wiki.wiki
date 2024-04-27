@@ -5,6 +5,9 @@
 * Preferences form, view and detail.
 * Multi-thread fetch for Firestore data retrieve.
 * Sign up / sign in states, detail and view.
+* Map Routes from user current location to restaurant location.
+* Fingerprint authentication.
+* Registration Cache strategie for eventual connection.
 
 ## Bussiness questions
 
