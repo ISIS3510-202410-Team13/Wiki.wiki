@@ -1,6 +1,19 @@
 ## Implemented Features
 
+* Map View for restaurant.
+* Cache for data to be shown.
+* Preferences form, view and detail.
+* Multi-thread fetch for Firestore data retrieve.
+* Sign up / sign in states, detail and view.
+
 ## Bussiness questions
+
+### Type 4 
+
+* Can user data and app usage patterns be used to identify trending cuisines or hidden popularities among specific student groups?
+
+* Can app data be anonymized and aggregated to provide valuable insights to participating restaurants about user preferences and optimize their offerings?
+
 
 ## Eventual connectivity Scenarios
 
