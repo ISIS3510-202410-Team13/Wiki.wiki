@@ -72,3 +72,7 @@ When the users logs in, they have the option that when they log in they can use 
 ## Ethics video
 
 The respective Ethics video link can be found [here](https://www.youtube.com/watch?v=o-ReptcjnzA)
+
+## Repository handling practices
+
+The following video is our research on good practices for GitHub repositories [click here](https://www.youtube.com/watch?v=bhiinhnBYfM)
