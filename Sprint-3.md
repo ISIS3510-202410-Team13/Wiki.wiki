@@ -1,0 +1,2 @@
+## Eventual connectivity strategies
+
