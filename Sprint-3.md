@@ -27,25 +27,26 @@ When the users logs in, they have the option that when they log in they can use 
 
 ## Cache Strategies
 
-### Usage the firestore library cache to use the items previously stored.
-### Saving the user registration form in cache to use in case there is no internet connection.
+* Usage the firestore library cache to use the items previously stored.
+* Saving the user registration form in cache to use in case there is no internet connection.
 
 
 ## LocalStorage Strategies
 
-### Usage of local storage to store the users login form credentials when they decide to use fingerprint instead of filling the login form with the credentials.
-### Saving the user preferences (e.g. is vegan?, distance prefered?, price range? etc.)
+* Usage of local storage to store the users login form credentials when they decide to use fingerprint instead of filling the login form with the credentials.
+* Saving the user preferences (e.g. is vegan?, distance prefered?, price range? etc.)
 
 ## Multithreading strategies
 
 
-##As mentioned before the Firestore fetch is done by using a multi-threading strategy which in kotlin is known as co-routine with the parameter Dispatchers.IO which is the optimized threads for network and disk tasks here is an example from our code:
+* As mentioned before the Firestore fetch is done by using a multi-threading strategy which in kotlin is known as co-routine with the parameter Dispatchers.IO which is the optimized threads for network and disk tasks here is an example from our code:
 
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/ae56f62f-51d8-409b-9a6e-b8540eeff919)
 
 ## Eventual Conectivity
 
-### Using cache and firestore conection statuses, in case an user performs registration operation and there's no internet connection this operation is performed right when the user gets internet connection again.
-###
+* Using cache and firestore conection statuses, in case an user performs registration operation and there's no internet connection this operation is performed right when the user gets internet connection again.
+
+*
 
 ## Ethics video
