@@ -14,6 +14,15 @@ As we use the Firestore by default the library uses cache by allowing the progra
 
 ![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/f75c8391-c8ae-422f-b9d3-168072dc0268)
 
+### Flutter
+
+#### Register using Cache 
+When the application starts, the user has the option to register in the application and then login. However, this user may have lost conection filling out the registration form, so when he or she presses the registration button, if there is no internet connection, the fields entered by the user in the registration will be saved in a volatile cache. When the user tries to enter the application again and has an internet connection, the previously executed registration operation will be generated and the user will no longer have to fill out the registration form again.
+
+### LogIn using Fingerprint & FaceId auth with localStorage
+
+When the users logs in, they have the option that when they log in they can use touch id in their next login by pressing a checkbox. This login operation will save the user's encrypted credentials in local storage so that the next time, if they press the fingerprint login button, they will not have to fill out the login form again.
+
 
 ### Flutter 
 
