@@ -71,3 +71,4 @@ When the users logs in, they have the option that when they log in they can use 
 
 ## Ethics video
 
+The respective Ethics video link can be found [here](https://www.youtube.com/watch?v=o-ReptcjnzA)
