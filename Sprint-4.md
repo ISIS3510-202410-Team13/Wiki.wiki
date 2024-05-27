@@ -133,13 +133,17 @@ There was still an improvement on the overall usage of memmory and battery.
 
 ### Kotlin
 
-#### Sign in / sign up state
-The state where an user is logged in on a device is stored on the local storeage of the application allowing the app to "remember" if an user is logged in and can bypass the sign up / sign in screen, it also remembers the users preferences by storaging them in the device's local storage.
-
 ### Cache use 
-As we use the Firestore by default the library uses cache by allowing the programmer configure the settings for cache use and the items fetched to store, here is an example from the kotlin project: 
+On the new reviews feature there was a caching strategy implemented also as we mentioned on the Sprint 3 the firestore libraries were the ones using the cache but now the cache memmory needs to be better handled to allow reviews to be stored and do not occupie more space than the strictly needed for the user to be seen.
 
-![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/f75c8391-c8ae-422f-b9d3-168072dc0268)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/9311ec72-d416-4cdc-b86f-b61f672c729e)
+
+
+### Local Storage
+For the new implemented Coupon feature the local storage strategy was implemented by created a json file to store the latest coupons because these are not so common offers so this will be stored on a file that eventualy will be updated but this will not be a recurrent task so it is ok to be done this way.
+
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/f8e222d9-7a9e-44e6-98f0-9df0aa720348)
+
 
 ### Flutter
 
