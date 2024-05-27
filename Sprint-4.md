@@ -119,7 +119,7 @@ There was still an improvement on the overall usage of memmory and battery.
 
 * Is there a need for a "hidden gems" section highlighting underrated establishments based on user ratings and engagement?
 
-###Type 5 Questions (Combination of Types):
+### Type 5 Questions (Combination of Types):
 * Do users with higher app engagement (frequent searches, reviews, loyalty program usage) exhibit different patterns in terms of preferred cuisines, price ranges, or dietary restrictions compared to less engaged users? (combines type 2 and type 4)
 
 ## Eventual connectivity Scenarios
