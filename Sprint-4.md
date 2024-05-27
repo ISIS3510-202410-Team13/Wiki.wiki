@@ -2,6 +2,8 @@
 
 ## Micro optimizations
 
+### Flutter
+
 For starters, we noticed we were getting an error in the code execution, this error suggested a memory leak somewhere in the code for the map view
 
 ![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/150e04ff-044b-4c1c-b9dd-d2b92038d497)
@@ -23,7 +25,65 @@ Before, we can see several processes that took up to 3 and a half seconds to be 
 After the fix, we can notice that the longest task now only took 1.8 seconds to be completed, and this is the only task that took over a second to be completed, therefore, we can assume this micro-optimization had a significant impact in the app's performance.
 ![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/90579cc8-6e03-4f79-8a11-b8f7635e6a33)
 
+### Kotlin
+To start with very good news is that no memory leaks where detected by the profiling tool, so that indicated that the use of memory was optimal from the start:
 
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/3b581c59-f54f-440f-8cef-0484901e89ac)
+
+Second, when looking for other performance issues we noticed that the mapview was causing a huge use of CPU and other resources so we adjusted that view for better and smoother use of resources:
+
+Before:
+
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/3a8fd21f-8b4b-477a-883f-e009c427a4f1)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/9ddd9201-bb85-4046-a039-bc649c78fd5b)
+
+After:
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/c2ca4c07-9ace-4370-a87e-ced2763142b5)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/5d0827b9-474d-48fe-90d9-9adae7b031a6)
+
+This changes allowed the application to reduce the use of CPU by 20% as shown on the images the use of CPU Dropped from 71% to 52% which is a great optimization considering the results and limits that the use of a demandant draw libraries.
+
+On the HomeviewModel which is the class incharged of fetching the data and showing it to the user when it first Signs into the app, there was another CPU performance issue by the app using almost 20% of CPU without performing any other action than retrieving data from the external base so there where some optimizations and code refactoring here are the changes:
+
+Before:
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/653244cc-0fbc-4af7-819d-c3b739c1c994)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/5fdf890b-6f53-4224-905b-56b5b9f358d9)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/04833205-d1d7-4d3b-90b3-b08975e786a6)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/46bd5526-9304-43d0-8779-be81dc230a58)
+
+After:
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/3578dccb-46a8-4df8-829a-cecb45f8bb75)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/3e8c5e77-493e-4e83-9ba3-c5453e0bc66a)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/a1fc7368-607b-4041-8857-0c28b3054ff3)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/ea086d4b-fbbb-4b7d-a16e-5117b1557385)
+
+The changes allowed a slight drop from the previous 15% to a 11% this is just a slight optimization but makes the app run smoother and have better response.
+
+For the recent reviews feature that was added to the application that was using improperly the memmory and battery of the device so we optimized the verifications tasks for better memmory use and less battery consumption
+
+Before:
+
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/8e719ea0-977a-4716-8656-86de186e6caa)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/6ffeefb5-139e-41de-91c8-9c03f3757849)
+
+After:
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/fde80bf2-2958-4283-a299-9d59b1cb4784)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/40b35a65-dd4f-4bf3-9c09-69f56adfe664)
+
+The proper use of memmory was slightly better and the current used by the device was lower meaning an improvement on the resources used
+
+Also the new coupon feature was optimized the same problems that the review feature had
+
+Before: 
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/a2e5b311-d0d3-4764-935a-8819416e7ac5)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/463a8e33-56fb-4a7a-9c00-7b4f6b01c6fd)
+
+After: 
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/e98ab522-60e8-440f-89bb-4e45c39ba375)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/c95688f4-c59d-45f0-b8d7-e082fe0cac43)
+![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/e91442a8-a694-41a2-8ba4-06cbfc8702ec)
+
+There was still an improvement on the overall usage of memmory and battery.
 
 ## Implemented Features
 * Application Login (Sprint 2)
@@ -44,6 +104,8 @@ After the fix, we can notice that the longest task now only took 1.8 seconds to 
 * Cache Usage Strategy for Coupon management (Sprint 4)
 * Local Storage Strategy for the reviews of the users (Sprint 4)
 * Eventual Conectivity applied for both views (Sprint 4)
+
+
 
 ## Bussiness questions
 
