@@ -15,6 +15,15 @@ Finally, we made it so that the subscription would be cancelled after the widget
 
 ![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/e82c7143-c9ee-461a-8201-836fa5a42d71)
 
+We ran CPU profilers both before and after fixing this memory leak, and we found significant differences in the application after closing the mapview widget:
+
+Before, we can see several processes that took up to 3 and a half seconds to be completed, and a grand total of 3 that took over a full second to complete:
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/d10f6027-252a-4327-83b2-8d0c9a3c716a)
+
+After the fix, we can notice that the longest task now only took 1.8 seconds to be completed, and this is the only task that took over a second to be completed, therefore, we can assume this micro-optimization had a significant impact in the app's performance.
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/90579cc8-6e03-4f79-8a11-b8f7635e6a33)
+
+
 
 ## Implemented Features
 * Application Login (Sprint 2)
