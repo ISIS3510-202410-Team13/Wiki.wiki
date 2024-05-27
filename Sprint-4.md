@@ -75,7 +75,9 @@ When the application starts, the user has the option to register in the applicat
 
 When the users logs in, they have the option that when they log in they can use touch id in their next login by pressing a checkbox. This login operation will save the user's encrypted credentials in local storage so that the next time, if they press the fingerprint login button, they will not have to fill out the login form again.
 
+### Reviews with localstorage
 
+When the reviews are retrieved from the backend of the application, they are saved to a file that's stored on the device, and if network conectivity fails, instead of loading the reviews from the database, the app falls back to loading those that are saved in the device instead. Also, since the restaurant's images can't be loaded without internet connection, if the connection is down, a generic image is shown in its place.
 
 ## Cache Strategies
 
