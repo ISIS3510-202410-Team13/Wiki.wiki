@@ -17,8 +17,24 @@ Finally, we made it so that the subscription would be cancelled after the widget
 
 
 ## Implemented Features
-
-* pongan lo q implementaron
+* Application Login (Sprint 2)
+* Map View (Sprint 2)
+* Search and filter Tab (Sprint 2)
+* Home page (Sprint 2)
+* Restaurant details view (Sprint 2)
+* Map View for restaurant.(Sprint 3)
+* Cache for data to be shown. (Sprint 3)
+* Preferences form, view and detail. (Sprint 3)
+* Multi-thread fetch for Firestore data retrieve. (Sprint 3)
+* Sign up / sign in states, detail and view. (Sprint 3)
+* Map Routes from user current location to restaurant location. (Sprint 3)
+* Fingerprint authentication. (Sprint 3)
+* Registration Cache strategy for eventual connection. (Sprint 3)
+* Review View and functionalies (Sprint 4)
+* Coupon View and functionalies (Sprint 4)
+* Cache Usage Strategy for Coupon management (Sprint 4)
+* Local Storage Strategy for the reviews of the users (Sprint 4)
+* Eventual Conectivity applied for both views (Sprint 4)
 
 ## Bussiness questions
 
