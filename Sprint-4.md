@@ -2,6 +2,20 @@
 
 ## Micro optimizations
 
+For starters, we noticed we were getting an error in the code execution, this error suggested a memory leak somewhere in the code for the map view
+
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/150e04ff-044b-4c1c-b9dd-d2b92038d497)
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/1d00cfed-f562-499d-8abc-418ba10e27bf)
+
+That was first and foremost the main thing that needed to be fixed, the way in which we fixed this was by implementing a StreamSubcription, this allowed us to only update the state of the widget when the location of the user changed, we also added several checks to make sure the widget was actually loaded in the widget tree before changing the state:
+
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/99540c72-1838-4e70-a12c-b311365c159e)
+
+Finally, we made it so that the subscription would be cancelled after the widget is disposed, to make sure the state wouldn't be updated after the widget is disposed:
+
+![imagen](https://github.com/ISIS3510-202410-Team13/Wiki/assets/58237454/e82c7143-c9ee-461a-8201-836fa5a42d71)
+
+
 ## Implemented Features
 
 * pongan lo q implementaron
