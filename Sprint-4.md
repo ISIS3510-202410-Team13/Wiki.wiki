@@ -181,7 +181,7 @@ When the coupons are retrieved from the backend of the application the most impo
 
 ## Ethics video
 
-The respective Ethics video link can be found [here](https://www.youtube.com/watch?v=o-ReptcjnzA)
+The respective Ethics video link can be found [here](https://www.youtube.com/watch?v=zXWu-UDHWYs)
 
 ## Repository handling practices
 
