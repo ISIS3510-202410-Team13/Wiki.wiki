@@ -98,7 +98,7 @@ When the coupons are retrieved from the backend of the application the most impo
 
 * Using cache and firestore conection statuses, in case a user wants to use a coupon, he can get the coupon code even if he does not have an internet connection. The validity of the coupon is also checked by date even if there is no internet.
 
-
+*Using Localstorage and saved generic images, in case a user wants to see the reviews for a restaurant, they will be able to see previously saved reviews and the restaurant's pictures will be replaced with a generic image instead of an error.
 
 ## Ethics video
 
