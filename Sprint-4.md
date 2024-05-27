@@ -109,12 +109,18 @@ There was still an improvement on the overall usage of memmory and battery.
 
 ## Bussiness questions
 
-### Type 4 
+### Type 2
 
-* Can user data and app usage patterns be used to identify trending cuisines or hidden popularities among specific student groups?
+* Are users effectively utilizing loyalty programs and promotions offered by participating establishments?
 
-* Can app data be anonymized and aggregated to provide valuable insights to participating restaurants about user preferences and optimize their offerings?
+* Do users engage with the social features for example friend recommendations, photo sharing and how impactful are they on user activity?
 
+### Type 3 Questions (New or Deprecated/Updated Features):
+
+* Is there a need for a "hidden gems" section highlighting underrated establishments based on user ratings and engagement?
+
+###Type 5 Questions (Combination of Types):
+* Do users with higher app engagement (frequent searches, reviews, loyalty program usage) exhibit different patterns in terms of preferred cuisines, price ranges, or dietary restrictions compared to less engaged users? (combines type 2 and type 4)
 
 ## Eventual connectivity Scenarios
 
