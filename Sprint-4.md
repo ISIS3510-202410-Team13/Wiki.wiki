@@ -1,4 +1,11 @@
 ## Value Proposition
+Our app makes it easier for restaurants and customers to connect. The Key features of Unibites App are:
+Search Engine Priority: Restaurants pay a monthly fee to show up first in search results, drawing in more customers.
+Exclusive Discounts: Restaurants can provide special deals through the app to encourage more visits.
+User Recommendations: Students can write and read reviews, helping others decide where to eat.
+Advanced Search Filters: Customers can quickly find places that match their dining needs.
+Advertising Opportunities: We offer ad space to various businesses to reach a wider audience.
+This approach makes our app essential for both restaurants looking to grow their customer base and customers seeking great places to eat around the University.
 
 ## Micro optimizations
 
