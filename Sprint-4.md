@@ -163,7 +163,6 @@ When the coupons are retrieved from the backend of the application the most impo
 
 ## Cache Strategies
 
-* Usage the firestore library cache to use the items previously stored.
 * Saving the users coupon information in cache and check coupon validity by date even if there is no connection.
 
 
