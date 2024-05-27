@@ -79,33 +79,26 @@ When the users logs in, they have the option that when they log in they can use 
 
 When the reviews are retrieved from the backend of the application, they are saved to a file that's stored on the device, and if network conectivity fails, instead of loading the reviews from the database, the app falls back to loading those that are saved in the device instead. Also, since the restaurant's images can't be loaded without internet connection, if the connection is down, a generic image is shown in its place.
 
+### Coupon Using a Caching fall back to network strategy
+When the coupons are retrieved from the backend of the application the most important information of the coupon (Description, ID, End Date) are saved in Shared Preferences Cache, and even if network conectivity fails, the application load the coupon information and checks the coupon end date to ensure that if the coupon is expired, it is disabled from the user and the user cannot use it or see the qr code.
+
 ## Cache Strategies
 
 * Usage the firestore library cache to use the items previously stored.
-* Saving the user registration form in cache to use in case there is no internet connection.
+* Saving the users coupon information in cache and check coupon validity by date even if there is no connection.
+
 
 
 ## LocalStorage Strategies
 
-* Usage of local storage to store the users login form credentials when they decide to use fingerprint instead of filling the login form with the credentials.
-* Saving the user preferences (e.g. is she vegan?, distance prefered?, price range? etc.)
-* Usage of local storage for the user preferences so that restaurants are shown based on those preferences, here is the implementation method for the local storage in Kotlin: 
+* Usage of local storage to store users and restaurants review information.
 
-![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/ec975ff7-33bd-4140-bde1-7857cd682d14)
-
-
-## Multithreading strategies
-
-
-* As mentioned before the Firestore fetch is done by using a multi-threading strategy which in kotlin is known as co-routine with the parameter Dispatchers.IO which is the optimized threads for network and disk tasks here is an example from our code:
-
-![image](https://github.com/ISIS3510-202410-Team13/Wiki/assets/60239198/ae56f62f-51d8-409b-9a6e-b8540eeff919)
 
 ## Eventual Conectivity
 
-* Using cache and firestore conection statuses, in case an user performs registration operation and there's no internet connection this operation is performed right when the user gets internet connection again.
+* Using cache and firestore conection statuses, in case a user wants to use a coupon, he can get the coupon code even if he does not have an internet connection. The validity of the coupon is also checked by date even if there is no internet.
 
-* using local storage in case there is no internet connection when the user performs the preferences registry this allows the app to push the data to Firestore when the user has internet connection again.
+
 
 ## Ethics video
 
